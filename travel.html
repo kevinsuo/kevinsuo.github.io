@@ -1,550 +1,115 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>双脚走世界/Go around the world</title>
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-
-	<!-- Add jQuery library -->
-	<script type="text/javascript" src="./ksuo_programming_files/lib/jquery-1.10.1.min.js"></script>
-
-	<!-- Add mousewheel plugin (this is optional) -->
-	<script type="text/javascript" src="./ksuo_programming_files/lib/jquery.mousewheel-3.0.6.pack.js"></script>
-
-	<!-- Add fancyBox main JS and CSS files -->
-	<script type="text/javascript" src="./ksuo_programming_files/source/jquery.fancybox.js?v=2.1.5"></script>
-	<link rel="stylesheet" type="text/css" href="./ksuo_programming_files/source/jquery.fancybox.css?v=2.1.5" media="screen" />
-
-	<!-- Add Button helper (this is optional) -->
-	<link rel="stylesheet" type="text/css" href="./ksuo_programming_files/source/helpers/jquery.fancybox-buttons.css?v=1.0.5" />
-	<script type="text/javascript" src="./ksuo_programming_files/source/helpers/jquery.fancybox-buttons.js?v=1.0.5"></script>
-
-	<!-- Add Thumbnail helper (this is optional) -->
-	<link rel="stylesheet" type="text/css" href="./ksuo_programming_files/source/helpers/jquery.fancybox-thumbs.css?v=1.0.7" />
-	<script type="text/javascript" src="./ksuo_programming_files/source/helpers/jquery.fancybox-thumbs.js?v=1.0.7"></script>
-
-	<!-- Add Media helper (this is optional) -->
-	<script type="text/javascript" src="./ksuo_programming_files/source/helpers/jquery.fancybox-media.js?v=1.0.6"></script>
-
-
-	
-
-	<script type="text/javascript">
-		$(document).ready(function() {
-			/*
-			 *  Simple image gallery. Uses default settings
-			 */
-
-			$('.fancybox').fancybox();
-
-			/*
-			 *  Different effects
-			 */
-
-			// Change title type, overlay closing speed
-			$(".fancybox-effects-a").fancybox({
-				helpers: {
-					title : {
-						type : 'outside'
-					},
-					overlay : {
-						speedOut : 0
-					}
-				}
-			});
-
-			// Disable opening and closing animations, change title type
-			$(".fancybox-effects-b").fancybox({
-				openEffect  : 'none',
-				closeEffect	: 'none',
-
-				helpers : {
-					title : {
-						type : 'over'
-					}
-				}
-			});
-
-			// Set custom style, close if clicked, change title type and overlay color
-			$(".fancybox-effects-c").fancybox({
-				wrapCSS    : 'fancybox-custom',
-				closeClick : true,
-
-				openEffect : 'none',
-
-				helpers : {
-					title : {
-						type : 'inside'
-					},
-					overlay : {
-						css : {
-							'background' : 'rgba(238,238,238,0.85)'
-						}
-					}
-				}
-			});
-
-			// Remove padding, set opening and closing animations, close if clicked and disable overlay
-			$(".fancybox-effects-d").fancybox({
-				padding: 0,
-
-				openEffect : 'elastic',
-				openSpeed  : 150,
-
-				closeEffect : 'elastic',
-				closeSpeed  : 150,
-
-				closeClick : true,
-
-				helpers : {
-					overlay : null
-				}
-			});
-
-			/*
-			 *  Button helper. Disable animations, hide close button, change title type and content
-			 */
-
-			$('.fancybox-buttons').fancybox({
-				openEffect  : 'none',
-				closeEffect : 'none',
-
-				prevEffect : 'none',
-				nextEffect : 'none',
-
-				closeBtn  : false,
-
-				helpers : {
-					title : {
-						type : 'inside'
-					},
-					buttons	: {}
-				},
-
-				afterLoad : function() {
-					this.title = 'Image ' + (this.index + 1) + ' of ' + this.group.length + (this.title ? ' - ' + this.title : '');
-				}
-			});
-
-
-			/*
-			 *  Thumbnail helper. Disable animations, hide close button, arrows and slide to next gallery item if clicked
-			 */
-
-			$('.fancybox-thumbs').fancybox({
-				prevEffect : 'none',
-				nextEffect : 'none',
-
-				closeBtn  : false,
-				arrows    : false,
-				nextClick : true,
-
-				helpers : {
-					thumbs : {
-						width  : 50,
-						height : 50
-					}
-				}
-			});
-
-			/*
-			 *  Media helper. Group items, disable animations, hide arrows, enable media and button helpers.
-			*/
-			$('.fancybox-media')
-				.attr('rel', 'media-gallery')
-				.fancybox({
-					openEffect : 'none',
-					closeEffect : 'none',
-					prevEffect : 'none',
-					nextEffect : 'none',
-
-					arrows : false,
-					helpers : {
-						media : {},
-						buttons : {}
-					}
-				});
-		});
-	</script>
-	<link rel="stylesheet" href="toggle.css">
-	<link rel="stylesheet" href="dark-mode.css">
-	<style type="text/css">
-		.fancybox-custom .fancybox-skin {
-			box-shadow: 0 0 50px #222;
-		}
-
-		body {
-			max-width: 700px;
-			margin: 0 auto;
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kevin Suo’s travel photo journal: places, people, and moments beyond the lab, from 2012 to 2022.">
+  <title>Travel · A Photo Journal | Kevin Suo</title>
+  <link rel="icon" href="./favicon.ico">
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./travel-gallery.js" defer></script>
 </head>
-
-
-
-<body class="">
-  <div class="toggle-container">
-      <label class="toggle-switch">
-          <input type="checkbox" id="darkModeToggle">
-          <span class="slider"></span>
-      </label>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="TOP">
+  <div class="container">
+    <div class="header-bar">
+    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html">About</a>
+<a href="./publication.html">Publications</a>
+<a href="./teaching.html">Teaching</a>
+<a href="./code-lab.html">CODE Lab</a>
+<a href="./opensource.html">Grants & Impact</a>
+<a href="./professional.html">Service</a>
+<a href="./travel.html" aria-current="page">Travel</a>
+<a href="./resources.html">Resources</a></nav>
+      <div class="header-actions">
+        <span class="institution">Kennesaw State University</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+      </div>
+    </div>
   </div>
-<!-- 使用fancybox jquery插件 -->
-
-	<font color="#000000">
-	<h2>Go around the world.
-	</h2>
-	</font>
-
-
-        <font color="#000000">
-        <h7>Jasper, 2022</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/jasper/jasper-1.jpg" data-fancybox-group="fancybox-18" title="Mountain"><img src="./ksuo_travel_files/jasper/jasper-1-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/jasper/jasper-2.jpg" data-fancybox-group="fancybox-18" title="Blue sky"><img src="./ksuo_travel_files/jasper/jasper-2-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/jasper/jasper-3.jpg" data-fancybox-group="fancybox-18" title="Farm land"><img src="./ksuo_travel_files/jasper/jasper-3-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/jasper/jasper-4.jpg" data-fancybox-group="fancybox-18" title="Country road"><img src="./ksuo_travel_files/jasper/jasper-4-s.jpg" alt="" /></a>
-        </p>
-
-
-
-
-
-
-
-        <font color="#000000">
-        <h7>San Francisco, 2021</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/sanf/1.jpg" data-fancybox-group="fancybox-18" title="San Francisco inner city"><img src="./ksuo_travel_files/sanf/1-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/sanf/2.jpg" data-fancybox-group="fancybox-18" title="Apple store outside"><img src="./ksuo_travel_files/sanf/2-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/sanf/3.jpg" data-fancybox-group="fancybox-18" title="Street flower"><img src="./ksuo_travel_files/sanf/3-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/sanf/4.jpg" data-fancybox-group="fancybox-18" title="Bayfront Park"><img src="./ksuo_travel_files/sanf/4-s.jpg" alt="" /></a>
-        </p>
-
-
-
-
-
-        <font color="#000000">
-        <h7>Kennesaw, 2020</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/kennesaw/kennesaw-1.jpeg" data-fancybox-group="fancybox-17" title="Kennesaw Mountain National Park"><img src="./ksuo_travel_files/kennesaw/kennesaw-1-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/kennesaw/kennesaw-2.jpeg" data-fancybox-group="fancybox-17" title="Sunny land"><img src="./ksuo_travel_files/kennesaw/kennesaw-2-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/kennesaw/kennesaw-3.jpeg" data-fancybox-group="fancybox-17" title="Flower ahead of a quiet house"><img src="./ksuo_travel_files/kennesaw/kennesaw-3-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/kennesaw/kennesaw-4.jpeg" data-fancybox-group="fancybox-17" title="Kennesaw State University"><img src="./ksuo_travel_files/kennesaw/kennesaw-4-s.jpeg" alt="" /></a>
-        </p>
-
-
-
-        <font color="#000000">
-        <h7>South Carolina, 2019</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/southcarolina/1.jpeg" data-fancybox-group="fancybox-16" title="Peaceful lake"><img src="./ksuo_travel_files/southcarolina/1-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/southcarolina/2.jpeg" data-fancybox-group="fancybox-16" title="Boundary of SC"><img src="./ksuo_travel_files/southcarolina/2-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/southcarolina/3.jpeg" data-fancybox-group="fancybox-16" title="Flag of SC"><img src="./ksuo_travel_files/southcarolina/3-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/southcarolina/4.jpeg" data-fancybox-group="fancybox-16" title="Pumpkins"><img src="./ksuo_travel_files/southcarolina/4-s.jpeg" alt="" /></a>
-        </p>
-
-
-
-        <font color="#000000">
-        <h7>Texas, 2019</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/texas/1.jpeg" data-fancybox-group="fancybox-15" title="Texas autumn"><img src="./ksuo_travel_files/texas/1-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/texas/2.jpeg" data-fancybox-group="fancybox-15" title="Texas plain"><img src="./ksuo_travel_files/texas/2-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/texas/3.jpeg" data-fancybox-group="fancybox-15" title="Dinosaur park"><img src="./ksuo_travel_files/texas/3-s.jpeg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/texas/4.jpeg" data-fancybox-group="fancybox-15" title="Texas agriculture"><img src="./ksuo_travel_files/texas/4-s.jpeg" alt="" /></a>
-        </p>
-
-
-
-
-        <font color="#000000">
-        <h7>Austria, 2018</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/austria/austria-1.jpg" data-fancybox-group="fancybox-14" title="Vienna"><img src="./ksuo_travel_files/austria/austria-1-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/austria/austria-2.jpg" data-fancybox-group="fancybox-14" title="Vienna"><img src="./ksuo_travel_files/austria/austria-2-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/austria/austria-3.jpg" data-fancybox-group="fancybox-14" title="Vienna"><img src="./ksuo_travel_files/austria/austria-3-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/austria/austria-4.jpg" data-fancybox-group="fancybox-14" title="Vienna"><img src="./ksuo_travel_files/austria/austria-4-s.jpg" alt="" /></a>
-        </p>
-
-
-
-
-
-        <font color="#000000">
-        <h7>Washington, 2018</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/washington/w1.jpg" data-fancybox-group="fancybox-13" title="Washington airport"><img src="./ksuo_travel_files/washington/w1-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/washington/w2.jpg" data-fancybox-group="fancybox-13" title="The Whitehouse"><img src="./ksuo_travel_files/washington/w2-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/washington/w3.jpg" data-fancybox-group="fancybox-13" title="Capitol Hill"><img src="./ksuo_travel_files/washington/w3-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/washington/w4.jpg" data-fancybox-group="fancybox-13" title="Capitol Hill"><img src="./ksuo_travel_files/washington/w4-s.jpg" alt="" /></a>
-        </p>
-
-
-
-       <font color="#000000">
-        <h7>Hawaii, 2017</h7>
-        </font>
-        <p>
-                <a class="fancybox" href="./ksuo_travel_files/hawaii/h1.jpg" data-fancybox-group="fancybox-12" title="Hawaii"><img src="./ksuo_travel_files/hawaii/h1-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/hawaii/h2.jpg" data-fancybox-group="fancybox-12" title="Airport"><img src="./ksuo_travel_files/hawaii/h2-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/hawaii/h3.jpg" data-fancybox-group="fancybox-12" title="Beach"><img src="./ksuo_travel_files/hawaii/h3-s.jpg" alt="" /></a>
-
-                <a class="fancybox" href="./ksuo_travel_files/hawaii/h4.jpg" data-fancybox-group="fancybox-12" title="Pearl harbor"><img src="./ksuo_travel_files/hawaii/h4-s.jpg" alt="" /></a>
-        </p>
-
-
-
-
-
-	<font color="#000000">
-	<h7>Santa Clara, 2016</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/santaclara/santaclara-1.jpg" data-fancybox-group="fancybox-11" title="A little hotel near the road"><img src="./ksuo_travel_files/santaclara/santaclara-1-s.jpg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/santaclara/santaclara-2.jpg" data-fancybox-group="fancybox-11" title="Tropical scenery"><img src="./ksuo_travel_files/santaclara/santaclara-2-s.jpg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/santaclara/santaclara-3.jpg" data-fancybox-group="fancybox-11" title="Bus station near the road"><img src="./ksuo_travel_files/santaclara/santaclara-3-s.jpg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/santaclara/santaclara-4.jpg" data-fancybox-group="fancybox-11" title="Huawei Research Center in Santa Clara"><img src="./ksuo_travel_files/santaclara/santaclara-4-s.jpg" alt="" /></a>
-	</p>
-
-
-
-
-	<font color="#000000">
-	<h7>Atlanta, 2016</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/atlanta/atlanta-1.jpeg" data-fancybox-group="fancybox-10" title="Atlanta Olympic Park"><img src="./ksuo_travel_files/atlanta/atlanta-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/atlanta/atlanta-2.jpeg" data-fancybox-group="fancybox-10" title="Georgia Institute of Technology"><img src="./ksuo_travel_files/atlanta/atlanta-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/atlanta/atlanta-3.jpeg" data-fancybox-group="fancybox-10" title="CNN world headquarter"><img src="./ksuo_travel_files/atlanta/atlanta-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/atlanta/atlanta-4.jpeg" data-fancybox-group="fancybox-10" title="Georgia Aquarium, the world's largest aquarium"><img src="./ksuo_travel_files/atlanta/atlanta-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-
-
-
-	<font color="#000000">
-	<h7>Aspen, 2016</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/aspen/aspen-1.jpeg" data-fancybox-group="fancybox-9" title="Aspen Downtown"><img src="./ksuo_travel_files/aspen/aspen-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/aspen/aspen-2.jpeg" data-fancybox-group="fancybox-9" title="Maroon Bells in Winter"><img src="./ksuo_travel_files/aspen/aspen-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/aspen/aspen-3.jpeg" data-fancybox-group="fancybox-9" title="Aspen Cable Car"><img src="./ksuo_travel_files/aspen/aspen-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/aspen/aspen-4.jpeg" data-fancybox-group="fancybox-9" title="Under Maroon Bells"><img src="./ksuo_travel_files/aspen/aspen-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-
-
-	<font color="#000000">
-	<h7>Portland, 2015</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/portland/portland-1.jpeg" data-fancybox-group="fancybox-8" title="Portland Location"><img src="./ksuo_travel_files/portland/portland-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/portland/portland-2.jpeg" data-fancybox-group="fancybox-8" title="Portland Downtown"><img src="./ksuo_travel_files/portland/portland-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/portland/portland-3.jpeg" data-fancybox-group="fancybox-8" title="Made in Oregon"><img src="./ksuo_travel_files/portland/portland-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/portland/portland-4.jpeg" data-fancybox-group="fancybox-8" title="Moda Center"><img src="./ksuo_travel_files/portland/portland-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-
-
-	<font color="#000000">
-	<h7>Mountain View, 2015</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/mountainview/mv-1.jpeg" data-fancybox-group="fancybox-7" title="Android Lollipop"><img src="./ksuo_travel_files/mountainview/mv-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/mountainview/mv-2.jpeg" data-fancybox-group="fancybox-7" title="Google Headquarters"><img src="./ksuo_travel_files/mountainview/mv-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/mountainview/mv-3.jpeg" data-fancybox-group="fancybox-7" title="Street View Car"><img src="./ksuo_travel_files/mountainview/mv-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/mountainview/mv-4.jpeg" data-fancybox-group="fancybox-7" title="Take a photo with Android"><img src="./ksuo_travel_files/mountainview/mv-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-
-	<font color="#000000">
-	<h7>Los Angeles, 2015</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/losangeles/la-1.jpeg" data-fancybox-group="fancybox-6" title="Los Angeles Airport"><img src="./ksuo_travel_files/losangeles/la-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/losangeles/la-2.jpeg" data-fancybox-group="fancybox-6" title="UCLA"><img src="./ksuo_travel_files/losangeles/la-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/losangeles/la-3.jpeg" data-fancybox-group="fancybox-6" title="Los Angeles Downtown"><img src="./ksuo_travel_files/losangeles/la-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/losangeles/la-4.jpeg" data-fancybox-group="fancybox-6" title="Pacific Ocean East Coast"><img src="./ksuo_travel_files/losangeles/la-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-
-	<font color="#000000">
-	<h7>Colorado Springs, 2014</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/colorado/colorado-1.jpeg" data-fancybox-group="fancybox-5" title="Great Dune National Park"><img src="./ksuo_travel_files/colorado/colorado-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/colorado/colorado-2.jpeg" data-fancybox-group="fancybox-5" title="Great Dune National Park"><img src="./ksuo_travel_files/colorado/colorado-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/colorado/colorado-3.jpeg" data-fancybox-group="fancybox-5" title="UCCS After Snow"><img src="./ksuo_travel_files/colorado/colorado-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/colorado/colorado-4.jpeg" data-fancybox-group="fancybox-5" title="Pikes Peak in Autumn"><img src="./ksuo_travel_files/colorado/colorado-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-	<font color="#000000">
-	<h7>Austin, 2013</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/austin/austin-1.jpeg" data-fancybox-group="fancybox-4" title="Colorado River in Austin"><img src="./ksuo_travel_files/austin/austin-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/austin/austin-2.jpeg" data-fancybox-group="fancybox-4" title="Austin Downtown"><img src="./ksuo_travel_files/austin/austin-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/austin/austin-3.jpeg" data-fancybox-group="fancybox-4" title="UT-Austin"><img src="./ksuo_travel_files/austin/austin-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/austin/austin-4.jpeg" data-fancybox-group="fancybox-4" title="Texus Government"><img src="./ksuo_travel_files/austin/austin-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-	<font color="#000000">
-	<h7>Houston, 2013</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/houston/houston-1.jpeg" data-fancybox-group="fancybox-3" title="Galveston"><img src="./ksuo_travel_files/houston/houston-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/houston/houston-2.jpeg" data-fancybox-group="fancybox-3" title="Galveston"><img src="./ksuo_travel_files/houston/houston-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/houston/houston-3.jpeg" data-fancybox-group="fancybox-3" title="Road in Houston"><img src="./ksuo_travel_files/houston/houston-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/houston/houston-4.jpeg" data-fancybox-group="fancybox-3" title="Toyota Center"><img src="./ksuo_travel_files/houston/houston-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-	<font color="#000000">
-	<h7>Kyoto, 2012</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/kyoto/kyoto-1.jpeg" data-fancybox-group="fancybox-2" title="Kinkakuji"><img src="./ksuo_travel_files/kyoto/kyoto-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/kyoto/kyoto-2.jpeg" data-fancybox-group="fancybox-2" title="Kyoto University"><img src="./ksuo_travel_files/kyoto/kyoto-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/kyoto/kyoto-3.jpeg" data-fancybox-group="fancybox-2" title="Fushimi Inari Shrine"><img src="./ksuo_travel_files/kyoto/kyoto-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/kyoto/kyoto-4.jpeg" data-fancybox-group="fancybox-2" title="Togetsu Bridge"><img src="./ksuo_travel_files/kyoto/kyoto-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-	<font color="#000000">
-	<h7>Nara, 2012</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/nara/nara-1.jpeg" data-fancybox-group="fancybox-1" title="Tower in Nara"><img src="./ksuo_travel_files/nara/nara-1-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/nara/nara-2.jpeg" data-fancybox-group="fancybox-1" title="Street in Nara"><img src="./ksuo_travel_files/nara/nara-2-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/nara/nara-3.jpeg" data-fancybox-group="fancybox-1" title="Restaurant in Nara"><img src="./ksuo_travel_files/nara/nara-3-s.jpeg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/nara/nara-4.jpeg" data-fancybox-group="fancybox-1" title="Todaiji"><img src="./ksuo_travel_files/nara/nara-4-s.jpeg" alt="" /></a>
-	</p>
-
-
-	<font color="#000000">
-	<h7>Tibet, 2012</h7>
-	</font>
-	<p>
-		<a class="fancybox" href="./ksuo_travel_files/tibet/tibet-1.jpeg" data-fancybox-group="fancybox-0" title="The Potala Palace"><img src="./ksuo_travel_files/tibet/tibet-s-1.jpg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/tibet/tibet-2.jpeg" data-fancybox-group="fancybox-0" title="Namtso Lake"><img src="./ksuo_travel_files/tibet/tibet-s-2.jpg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/tibet/tibet-3.jpeg" data-fancybox-group="fancybox-0" title="Nyingchi, Tibet"><img src="./ksuo_travel_files/tibet/tibet-s-3.jpg" alt="" /></a>
-
-		<a class="fancybox" href="./ksuo_travel_files/tibet/tibet-4.jpeg" data-fancybox-group="fancybox-0" title="Mountain more than 5000m"><img src="./ksuo_travel_files/tibet/tibet-s-4.jpg" alt="" /></a>
-	</p>
-
-
-	<font color="#000000">
-        <h7>Keep Going...</h7>
-	</font>
-	<br>
-	<br>
-<script>
-    const darkModeToggle = document.getElementById('darkModeToggle');
-    const body = document.body;
-    const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
-
-    function setTheme(theme) {
-        body.classList.toggle('dark-mode', theme === 'dark');
-        darkModeToggle.checked = theme === 'dark';
-        localStorage.setItem('darkMode', theme);
-    }
-
-    // Check for saved dark mode preference
-    const savedTheme = localStorage.getItem('darkMode');
-
-    if (savedTheme) {
-        setTheme(savedTheme);
-    } else if (prefersDarkScheme.matches) {
-        setTheme('dark');
-    } else {
-        setTheme('light');
-    }
-
-    darkModeToggle.addEventListener('change', () => {
-        const theme = darkModeToggle.checked ? 'dark' : 'light';
-        setTheme(theme);
-    });
-
-    prefersDarkScheme.addEventListener('change', (e) => {
-        const theme = e.matches ? 'dark' : 'light';
-        // Only change the theme if there is no user preference stored
-        if (!localStorage.getItem('darkMode')) {
-            setTheme(theme);
-        }
-    });
-</script>
+</header>
+<main id="main" class="container page-main travel-page">
+  <div class="page-heading travel-heading"><div><p class="eyebrow">Beyond the lab · A photo journal</p><h1>Travel</h1><p>Places, people, and moments along the way.</p></div><p class="travel-years">2012 <span aria-hidden="true">—</span><span class="sr-only">to</span> 2022</p></div>
+  <div class="travel-toolbar"><div class="travel-filters" role="group" aria-label="Filter journeys by year" hidden><button type="button" class="travel-filter" data-year="all" aria-pressed="true">All journeys</button><button type="button" class="travel-filter" data-year="2022" aria-pressed="false">2022</button><button type="button" class="travel-filter" data-year="2021" aria-pressed="false">2021</button><button type="button" class="travel-filter" data-year="2020" aria-pressed="false">2020</button><button type="button" class="travel-filter" data-year="2019" aria-pressed="false">2019</button><button type="button" class="travel-filter" data-year="2018" aria-pressed="false">2018</button><button type="button" class="travel-filter" data-year="2017" aria-pressed="false">2017</button><button type="button" class="travel-filter" data-year="2016" aria-pressed="false">2016</button><button type="button" class="travel-filter" data-year="2015" aria-pressed="false">2015</button><button type="button" class="travel-filter" data-year="2014" aria-pressed="false">2014</button><button type="button" class="travel-filter" data-year="2013" aria-pressed="false">2013</button><button type="button" class="travel-filter" data-year="2012" aria-pressed="false">2012</button></div><p class="travel-result-count" id="travelResultCount" role="status" aria-live="polite">20 journeys · 80 photographs</p></div>
+  <div class="travel-albums" id="travelAlbums"><article class="travel-album" id="jasper-2022" data-year="2022" aria-labelledby="jasper-2022-title">
+  <div class="travel-album-heading"><h2 id="jasper-2022-title">Jasper</h2><span class="travel-year">2022</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/jasper/jasper-1.jpg" data-caption="Mountain" aria-label="View Mountain · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-1.jpg" alt="Mountain · Jasper" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Mountain</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-2.jpg" data-caption="Blue sky" aria-label="View Blue sky · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-2-s.jpg" alt="Blue sky · Jasper" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-3.jpg" data-caption="Farm land" aria-label="View Farm land · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-3-s.jpg" alt="Farm land · Jasper" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-4.jpg" data-caption="Country road" aria-label="View Country road · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-4-s.jpg" alt="Country road · Jasper" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="san-francisco-2021" data-year="2021" aria-labelledby="san-francisco-2021-title">
+  <div class="travel-album-heading"><h2 id="san-francisco-2021-title">San Francisco</h2><span class="travel-year">2021</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/sanf/1.jpg" data-caption="San Francisco inner city" aria-label="View San Francisco inner city · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/1.jpg" alt="San Francisco inner city · San Francisco" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">San Francisco inner city</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/sanf/2.jpg" data-caption="Apple store outside" aria-label="View Apple store outside · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/2-s.jpg" alt="Apple store outside · San Francisco" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/sanf/3.jpg" data-caption="Street flower" aria-label="View Street flower · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/3-s.jpg" alt="Street flower · San Francisco" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/sanf/4.jpg" data-caption="Bayfront Park" aria-label="View Bayfront Park · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/4-s.jpg" alt="Bayfront Park · San Francisco" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="kennesaw-2020" data-year="2020" aria-labelledby="kennesaw-2020-title">
+  <div class="travel-album-heading"><h2 id="kennesaw-2020-title">Kennesaw</h2><span class="travel-year">2020</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/kennesaw/kennesaw-1.jpeg" data-caption="Kennesaw Mountain National Park" aria-label="View Kennesaw Mountain National Park · Kennesaw, 2020"><img src="./ksuo_travel_files/kennesaw/kennesaw-1.jpeg" alt="Kennesaw Mountain National Park · Kennesaw" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Kennesaw Mountain National Park</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/kennesaw/kennesaw-2.jpeg" data-caption="Sunny land" aria-label="View Sunny land · Kennesaw, 2020"><img src="./ksuo_travel_files/kennesaw/kennesaw-2-s.jpeg" alt="Sunny land · Kennesaw" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/kennesaw/kennesaw-3.jpeg" data-caption="Flower ahead of a quiet house" aria-label="View Flower ahead of a quiet house · Kennesaw, 2020"><img src="./ksuo_travel_files/kennesaw/kennesaw-3-s.jpeg" alt="Flower ahead of a quiet house · Kennesaw" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/kennesaw/kennesaw-4.jpeg" data-caption="Kennesaw State University" aria-label="View Kennesaw State University · Kennesaw, 2020"><img src="./ksuo_travel_files/kennesaw/kennesaw-4-s.jpeg" alt="Kennesaw State University · Kennesaw" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="south-carolina-2019" data-year="2019" aria-labelledby="south-carolina-2019-title">
+  <div class="travel-album-heading"><h2 id="south-carolina-2019-title">South Carolina</h2><span class="travel-year">2019</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/southcarolina/1.jpeg" data-caption="Peaceful lake" aria-label="View Peaceful lake · South Carolina, 2019"><img src="./ksuo_travel_files/southcarolina/1.jpeg" alt="Peaceful lake · South Carolina" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Peaceful lake</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/southcarolina/2.jpeg" data-caption="Boundary of SC" aria-label="View Boundary of SC · South Carolina, 2019"><img src="./ksuo_travel_files/southcarolina/2-s.jpeg" alt="Boundary of SC · South Carolina" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/southcarolina/3.jpeg" data-caption="Flag of SC" aria-label="View Flag of SC · South Carolina, 2019"><img src="./ksuo_travel_files/southcarolina/3-s.jpeg" alt="Flag of SC · South Carolina" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/southcarolina/4.jpeg" data-caption="Pumpkins" aria-label="View Pumpkins · South Carolina, 2019"><img src="./ksuo_travel_files/southcarolina/4-s.jpeg" alt="Pumpkins · South Carolina" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="texas-2019" data-year="2019" aria-labelledby="texas-2019-title">
+  <div class="travel-album-heading"><h2 id="texas-2019-title">Texas</h2><span class="travel-year">2019</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/texas/1.jpeg" data-caption="Texas autumn" aria-label="View Texas autumn · Texas, 2019"><img src="./ksuo_travel_files/texas/1.jpeg" alt="Texas autumn · Texas" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Texas autumn</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/texas/2.jpeg" data-caption="Texas plain" aria-label="View Texas plain · Texas, 2019"><img src="./ksuo_travel_files/texas/2-s.jpeg" alt="Texas plain · Texas" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/texas/3.jpeg" data-caption="Dinosaur park" aria-label="View Dinosaur park · Texas, 2019"><img src="./ksuo_travel_files/texas/3-s.jpeg" alt="Dinosaur park · Texas" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/texas/4.jpeg" data-caption="Texas agriculture" aria-label="View Texas agriculture · Texas, 2019"><img src="./ksuo_travel_files/texas/4-s.jpeg" alt="Texas agriculture · Texas" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="austria-2018" data-year="2018" aria-labelledby="austria-2018-title">
+  <div class="travel-album-heading"><h2 id="austria-2018-title">Austria</h2><span class="travel-year">2018</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/austria/austria-1.jpg" data-caption="Vienna" aria-label="View Vienna · Austria, 2018"><img src="./ksuo_travel_files/austria/austria-1.jpg" alt="Vienna · Austria" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Vienna</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/austria/austria-2.jpg" data-caption="Vienna" aria-label="View Vienna · Austria, 2018"><img src="./ksuo_travel_files/austria/austria-2-s.jpg" alt="Vienna · Austria" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/austria/austria-3.jpg" data-caption="Vienna" aria-label="View Vienna · Austria, 2018"><img src="./ksuo_travel_files/austria/austria-3-s.jpg" alt="Vienna · Austria" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/austria/austria-4.jpg" data-caption="Vienna" aria-label="View Vienna · Austria, 2018"><img src="./ksuo_travel_files/austria/austria-4-s.jpg" alt="Vienna · Austria" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="washington-2018" data-year="2018" aria-labelledby="washington-2018-title">
+  <div class="travel-album-heading"><h2 id="washington-2018-title">Washington</h2><span class="travel-year">2018</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/washington/w1.jpg" data-caption="Washington airport" aria-label="View Washington airport · Washington, 2018"><img src="./ksuo_travel_files/washington/w1.jpg" alt="Washington airport · Washington" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Washington airport</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/washington/w2.jpg" data-caption="The Whitehouse" aria-label="View The Whitehouse · Washington, 2018"><img src="./ksuo_travel_files/washington/w2-s.jpg" alt="The Whitehouse · Washington" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/washington/w3.jpg" data-caption="Capitol Hill" aria-label="View Capitol Hill · Washington, 2018"><img src="./ksuo_travel_files/washington/w3-s.jpg" alt="Capitol Hill · Washington" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/washington/w4.jpg" data-caption="Capitol Hill" aria-label="View Capitol Hill · Washington, 2018"><img src="./ksuo_travel_files/washington/w4-s.jpg" alt="Capitol Hill · Washington" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="hawaii-2017" data-year="2017" aria-labelledby="hawaii-2017-title">
+  <div class="travel-album-heading"><h2 id="hawaii-2017-title">Hawaii</h2><span class="travel-year">2017</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/hawaii/h1.jpg" data-caption="Hawaii" aria-label="View Hawaii · Hawaii, 2017"><img src="./ksuo_travel_files/hawaii/h1.jpg" alt="Hawaii · Hawaii" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Hawaii</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/hawaii/h2.jpg" data-caption="Airport" aria-label="View Airport · Hawaii, 2017"><img src="./ksuo_travel_files/hawaii/h2-s.jpg" alt="Airport · Hawaii" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/hawaii/h3.jpg" data-caption="Beach" aria-label="View Beach · Hawaii, 2017"><img src="./ksuo_travel_files/hawaii/h3-s.jpg" alt="Beach · Hawaii" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/hawaii/h4.jpg" data-caption="Pearl harbor" aria-label="View Pearl harbor · Hawaii, 2017"><img src="./ksuo_travel_files/hawaii/h4-s.jpg" alt="Pearl harbor · Hawaii" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="santa-clara-2016" data-year="2016" aria-labelledby="santa-clara-2016-title">
+  <div class="travel-album-heading"><h2 id="santa-clara-2016-title">Santa Clara</h2><span class="travel-year">2016</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/santaclara/santaclara-1.jpg" data-caption="A little hotel near the road" aria-label="View A little hotel near the road · Santa Clara, 2016"><img src="./ksuo_travel_files/santaclara/santaclara-1.jpg" alt="A little hotel near the road · Santa Clara" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">A little hotel near the road</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/santaclara/santaclara-2.jpg" data-caption="Tropical scenery" aria-label="View Tropical scenery · Santa Clara, 2016"><img src="./ksuo_travel_files/santaclara/santaclara-2-s.jpg" alt="Tropical scenery · Santa Clara" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/santaclara/santaclara-3.jpg" data-caption="Bus station near the road" aria-label="View Bus station near the road · Santa Clara, 2016"><img src="./ksuo_travel_files/santaclara/santaclara-3-s.jpg" alt="Bus station near the road · Santa Clara" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/santaclara/santaclara-4.jpg" data-caption="Huawei Research Center in Santa Clara" aria-label="View Huawei Research Center in Santa Clara · Santa Clara, 2016"><img src="./ksuo_travel_files/santaclara/santaclara-4-s.jpg" alt="Huawei Research Center in Santa Clara · Santa Clara" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="atlanta-2016" data-year="2016" aria-labelledby="atlanta-2016-title">
+  <div class="travel-album-heading"><h2 id="atlanta-2016-title">Atlanta</h2><span class="travel-year">2016</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/atlanta/atlanta-1.jpeg" data-caption="Atlanta Olympic Park" aria-label="View Atlanta Olympic Park · Atlanta, 2016"><img src="./ksuo_travel_files/atlanta/atlanta-1.jpeg" alt="Atlanta Olympic Park · Atlanta" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Atlanta Olympic Park</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/atlanta/atlanta-2.jpeg" data-caption="Georgia Institute of Technology" aria-label="View Georgia Institute of Technology · Atlanta, 2016"><img src="./ksuo_travel_files/atlanta/atlanta-2-s.jpeg" alt="Georgia Institute of Technology · Atlanta" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/atlanta/atlanta-3.jpeg" data-caption="CNN world headquarter" aria-label="View CNN world headquarter · Atlanta, 2016"><img src="./ksuo_travel_files/atlanta/atlanta-3-s.jpeg" alt="CNN world headquarter · Atlanta" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/atlanta/atlanta-4.jpeg" data-caption="Georgia Aquarium, the world&#x27;s largest aquarium" aria-label="View Georgia Aquarium, the world&#x27;s largest aquarium · Atlanta, 2016"><img src="./ksuo_travel_files/atlanta/atlanta-4-s.jpeg" alt="Georgia Aquarium, the world&#x27;s largest aquarium · Atlanta" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="aspen-2016" data-year="2016" aria-labelledby="aspen-2016-title">
+  <div class="travel-album-heading"><h2 id="aspen-2016-title">Aspen</h2><span class="travel-year">2016</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/aspen/aspen-1.jpeg" data-caption="Aspen Downtown" aria-label="View Aspen Downtown · Aspen, 2016"><img src="./ksuo_travel_files/aspen/aspen-1.jpeg" alt="Aspen Downtown · Aspen" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Aspen Downtown</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/aspen/aspen-2.jpeg" data-caption="Maroon Bells in Winter" aria-label="View Maroon Bells in Winter · Aspen, 2016"><img src="./ksuo_travel_files/aspen/aspen-2-s.jpeg" alt="Maroon Bells in Winter · Aspen" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/aspen/aspen-3.jpeg" data-caption="Aspen Cable Car" aria-label="View Aspen Cable Car · Aspen, 2016"><img src="./ksuo_travel_files/aspen/aspen-3-s.jpeg" alt="Aspen Cable Car · Aspen" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/aspen/aspen-4.jpeg" data-caption="Under Maroon Bells" aria-label="View Under Maroon Bells · Aspen, 2016"><img src="./ksuo_travel_files/aspen/aspen-4-s.jpeg" alt="Under Maroon Bells · Aspen" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="portland-2015" data-year="2015" aria-labelledby="portland-2015-title">
+  <div class="travel-album-heading"><h2 id="portland-2015-title">Portland</h2><span class="travel-year">2015</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/portland/portland-1.jpeg" data-caption="Portland Location" aria-label="View Portland Location · Portland, 2015"><img src="./ksuo_travel_files/portland/portland-1.jpeg" alt="Portland Location · Portland" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Portland Location</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/portland/portland-2.jpeg" data-caption="Portland Downtown" aria-label="View Portland Downtown · Portland, 2015"><img src="./ksuo_travel_files/portland/portland-2-s.jpeg" alt="Portland Downtown · Portland" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/portland/portland-3.jpeg" data-caption="Made in Oregon" aria-label="View Made in Oregon · Portland, 2015"><img src="./ksuo_travel_files/portland/portland-3-s.jpeg" alt="Made in Oregon · Portland" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/portland/portland-4.jpeg" data-caption="Moda Center" aria-label="View Moda Center · Portland, 2015"><img src="./ksuo_travel_files/portland/portland-4-s.jpeg" alt="Moda Center · Portland" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="mountain-view-2015" data-year="2015" aria-labelledby="mountain-view-2015-title">
+  <div class="travel-album-heading"><h2 id="mountain-view-2015-title">Mountain View</h2><span class="travel-year">2015</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/mountainview/mv-1.jpeg" data-caption="Android Lollipop" aria-label="View Android Lollipop · Mountain View, 2015"><img src="./ksuo_travel_files/mountainview/mv-1.jpeg" alt="Android Lollipop · Mountain View" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Android Lollipop</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/mountainview/mv-2.jpeg" data-caption="Google Headquarters" aria-label="View Google Headquarters · Mountain View, 2015"><img src="./ksuo_travel_files/mountainview/mv-2-s.jpeg" alt="Google Headquarters · Mountain View" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/mountainview/mv-3.jpeg" data-caption="Street View Car" aria-label="View Street View Car · Mountain View, 2015"><img src="./ksuo_travel_files/mountainview/mv-3-s.jpeg" alt="Street View Car · Mountain View" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/mountainview/mv-4.jpeg" data-caption="Take a photo with Android" aria-label="View Take a photo with Android · Mountain View, 2015"><img src="./ksuo_travel_files/mountainview/mv-4-s.jpeg" alt="Take a photo with Android · Mountain View" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="los-angeles-2015" data-year="2015" aria-labelledby="los-angeles-2015-title">
+  <div class="travel-album-heading"><h2 id="los-angeles-2015-title">Los Angeles</h2><span class="travel-year">2015</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/losangeles/la-1.jpeg" data-caption="Los Angeles Airport" aria-label="View Los Angeles Airport · Los Angeles, 2015"><img src="./ksuo_travel_files/losangeles/la-1.jpeg" alt="Los Angeles Airport · Los Angeles" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Los Angeles Airport</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/losangeles/la-2.jpeg" data-caption="UCLA" aria-label="View UCLA · Los Angeles, 2015"><img src="./ksuo_travel_files/losangeles/la-2-s.jpeg" alt="UCLA · Los Angeles" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/losangeles/la-3.jpeg" data-caption="Los Angeles Downtown" aria-label="View Los Angeles Downtown · Los Angeles, 2015"><img src="./ksuo_travel_files/losangeles/la-3-s.jpeg" alt="Los Angeles Downtown · Los Angeles" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/losangeles/la-4.jpeg" data-caption="Pacific Ocean East Coast" aria-label="View Pacific Ocean East Coast · Los Angeles, 2015"><img src="./ksuo_travel_files/losangeles/la-4-s.jpeg" alt="Pacific Ocean East Coast · Los Angeles" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="colorado-springs-2014" data-year="2014" aria-labelledby="colorado-springs-2014-title">
+  <div class="travel-album-heading"><h2 id="colorado-springs-2014-title">Colorado Springs</h2><span class="travel-year">2014</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/colorado/colorado-1.jpeg" data-caption="Great Dune National Park" aria-label="View Great Dune National Park · Colorado Springs, 2014"><img src="./ksuo_travel_files/colorado/colorado-1.jpeg" alt="Great Dune National Park · Colorado Springs" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Great Dune National Park</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/colorado/colorado-2.jpeg" data-caption="Great Dune National Park" aria-label="View Great Dune National Park · Colorado Springs, 2014"><img src="./ksuo_travel_files/colorado/colorado-2-s.jpeg" alt="Great Dune National Park · Colorado Springs" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/colorado/colorado-3.jpeg" data-caption="UCCS After Snow" aria-label="View UCCS After Snow · Colorado Springs, 2014"><img src="./ksuo_travel_files/colorado/colorado-3-s.jpeg" alt="UCCS After Snow · Colorado Springs" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/colorado/colorado-4.jpeg" data-caption="Pikes Peak in Autumn" aria-label="View Pikes Peak in Autumn · Colorado Springs, 2014"><img src="./ksuo_travel_files/colorado/colorado-4-s.jpeg" alt="Pikes Peak in Autumn · Colorado Springs" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="austin-2013" data-year="2013" aria-labelledby="austin-2013-title">
+  <div class="travel-album-heading"><h2 id="austin-2013-title">Austin</h2><span class="travel-year">2013</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/austin/austin-1.jpeg" data-caption="Colorado River in Austin" aria-label="View Colorado River in Austin · Austin, 2013"><img src="./ksuo_travel_files/austin/austin-1.jpeg" alt="Colorado River in Austin · Austin" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Colorado River in Austin</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/austin/austin-2.jpeg" data-caption="Austin Downtown" aria-label="View Austin Downtown · Austin, 2013"><img src="./ksuo_travel_files/austin/austin-2-s.jpeg" alt="Austin Downtown · Austin" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/austin/austin-3.jpeg" data-caption="UT-Austin" aria-label="View UT-Austin · Austin, 2013"><img src="./ksuo_travel_files/austin/austin-3-s.jpeg" alt="UT-Austin · Austin" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/austin/austin-4.jpeg" data-caption="Texus Government" aria-label="View Texus Government · Austin, 2013"><img src="./ksuo_travel_files/austin/austin-4-s.jpeg" alt="Texus Government · Austin" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="houston-2013" data-year="2013" aria-labelledby="houston-2013-title">
+  <div class="travel-album-heading"><h2 id="houston-2013-title">Houston</h2><span class="travel-year">2013</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/houston/houston-1.jpeg" data-caption="Galveston" aria-label="View Galveston · Houston, 2013"><img src="./ksuo_travel_files/houston/houston-1.jpeg" alt="Galveston · Houston" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Galveston</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/houston/houston-2.jpeg" data-caption="Galveston" aria-label="View Galveston · Houston, 2013"><img src="./ksuo_travel_files/houston/houston-2-s.jpeg" alt="Galveston · Houston" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/houston/houston-3.jpeg" data-caption="Road in Houston" aria-label="View Road in Houston · Houston, 2013"><img src="./ksuo_travel_files/houston/houston-3-s.jpeg" alt="Road in Houston · Houston" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/houston/houston-4.jpeg" data-caption="Toyota Center" aria-label="View Toyota Center · Houston, 2013"><img src="./ksuo_travel_files/houston/houston-4-s.jpeg" alt="Toyota Center · Houston" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="kyoto-2012" data-year="2012" aria-labelledby="kyoto-2012-title">
+  <div class="travel-album-heading"><h2 id="kyoto-2012-title">Kyoto</h2><span class="travel-year">2012</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/kyoto/kyoto-1.jpeg" data-caption="Kinkakuji" aria-label="View Kinkakuji · Kyoto, 2012"><img src="./ksuo_travel_files/kyoto/kyoto-1.jpeg" alt="Kinkakuji · Kyoto" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Kinkakuji</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/kyoto/kyoto-2.jpeg" data-caption="Kyoto University" aria-label="View Kyoto University · Kyoto, 2012"><img src="./ksuo_travel_files/kyoto/kyoto-2-s.jpeg" alt="Kyoto University · Kyoto" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/kyoto/kyoto-3.jpeg" data-caption="Fushimi Inari Shrine" aria-label="View Fushimi Inari Shrine · Kyoto, 2012"><img src="./ksuo_travel_files/kyoto/kyoto-3-s.jpeg" alt="Fushimi Inari Shrine · Kyoto" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/kyoto/kyoto-4.jpeg" data-caption="Togetsu Bridge" aria-label="View Togetsu Bridge · Kyoto, 2012"><img src="./ksuo_travel_files/kyoto/kyoto-4-s.jpeg" alt="Togetsu Bridge · Kyoto" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="nara-2012" data-year="2012" aria-labelledby="nara-2012-title">
+  <div class="travel-album-heading"><h2 id="nara-2012-title">Nara</h2><span class="travel-year">2012</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/nara/nara-1.jpeg" data-caption="Tower in Nara" aria-label="View Tower in Nara · Nara, 2012"><img src="./ksuo_travel_files/nara/nara-1.jpeg" alt="Tower in Nara · Nara" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Tower in Nara</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/nara/nara-2.jpeg" data-caption="Street in Nara" aria-label="View Street in Nara · Nara, 2012"><img src="./ksuo_travel_files/nara/nara-2-s.jpeg" alt="Street in Nara · Nara" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/nara/nara-3.jpeg" data-caption="Restaurant in Nara" aria-label="View Restaurant in Nara · Nara, 2012"><img src="./ksuo_travel_files/nara/nara-3-s.jpeg" alt="Restaurant in Nara · Nara" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/nara/nara-4.jpeg" data-caption="Todaiji" aria-label="View Todaiji · Nara, 2012"><img src="./ksuo_travel_files/nara/nara-4-s.jpeg" alt="Todaiji · Nara" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article><article class="travel-album" id="tibet-2012" data-year="2012" aria-labelledby="tibet-2012-title">
+  <div class="travel-album-heading"><h2 id="tibet-2012-title">Tibet</h2><span class="travel-year">2012</span></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/tibet/tibet-1.jpeg" data-caption="The Potala Palace" aria-label="View The Potala Palace · Tibet, 2012"><img src="./ksuo_travel_files/tibet/tibet-1.jpeg" alt="The Potala Palace · Tibet" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">The Potala Palace</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/tibet/tibet-2.jpeg" data-caption="Namtso Lake" aria-label="View Namtso Lake · Tibet, 2012"><img src="./ksuo_travel_files/tibet/tibet-s-2.jpg" alt="Namtso Lake · Tibet" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/tibet/tibet-3.jpeg" data-caption="Nyingchi, Tibet" aria-label="View Nyingchi, Tibet · Tibet, 2012"><img src="./ksuo_travel_files/tibet/tibet-s-3.jpg" alt="Nyingchi, Tibet · Tibet" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/tibet/tibet-4.jpeg" data-caption="Mountain more than 5000m" aria-label="View Mountain more than 5000m · Tibet, 2012"><img src="./ksuo_travel_files/tibet/tibet-s-4.jpg" alt="Mountain more than 5000m · Tibet" width="612" height="612" loading="lazy" decoding="async"></a></div>
+</article></div>
+  <p class="travel-endnote">Keep going.</p>
+</main>
+<dialog class="photo-dialog" id="photoDialog" aria-labelledby="photoDialogTitle">
+  <div class="photo-dialog-content">
+    <div class="photo-dialog-toolbar"><div><h2 id="photoDialogTitle">Travel photographs</h2><p id="photoCounter" aria-live="polite"></p></div><div class="photo-dialog-actions"><a id="photoOriginal" target="_blank" rel="noopener">Original ↗</a><button type="button" class="photo-dialog-close" id="photoClose" aria-label="Close photo viewer">×</button></div></div>
+    <div class="photo-dialog-stage"><button type="button" class="photo-step photo-previous" id="photoPrevious" aria-label="Previous photograph">‹</button><img class="photo-dialog-image" id="photoImage" alt=""><button type="button" class="photo-step photo-next" id="photoNext" aria-label="Next photograph">›</button></div>
+    <p class="photo-dialog-caption" id="photoCaption"></p>
+  </div>
+</dialog>
+<footer class="site-footer container">
+  <span>Kevin Suo · Department of Computer Science · Kennesaw State University</span>
+  <a href="#TOP">Back to top ↑</a>
+</footer>
 </body>
 </html>

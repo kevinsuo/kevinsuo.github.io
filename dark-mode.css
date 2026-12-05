@@ -1,36 +1,47 @@
-body.dark-mode {
-    background-color: #121212;
-    color: #ffffff;
+@import url('./palette.css');
+
+/* Keep older project pages on the same palette and saved theme. */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    border-top: 4px solid var(--ksu-gold);
 }
 
-body.dark-mode a {
-    color: #bb86fc;
+body img {
+    max-width: 100%;
+    height: auto;
 }
 
-body.dark-mode h2,
-body.dark-mode h4 {
-    color: #bb86fc;
+body a,
+body a[style*="#00ABA4"],
+body a[style*="#872546"] {
+    color: var(--accent) !important;
+    text-decoration-color: var(--ksu-gold);
+    text-underline-offset: 3px;
 }
 
-body.dark-mode font[color="#000000"] {
-    color: #ffffff;
+body font[color="#000000"] {
+    color: var(--text);
 }
 
-body.dark-mode a[style*="#00ABA4"] {
-    color: #03dac6;
+body font[color="#872546"],
+body h2,
+body h4 {
+    color: var(--accent);
 }
 
-body.dark-mode font[color="#872546"] {
-    color: #cf6679;
+body table th,
+body table td {
+    color: var(--text);
+    background-color: var(--surface);
+    border-color: var(--border);
 }
 
-body.dark-mode a[style*="#872546"] {
-    color: #cf6679;
+body table th {
+    background-color: var(--accent-soft);
 }
 
-body.dark-mode table th,
-body.dark-mode table td {
-    color: #ffffff;
-    background-color: #1e1e1e;
-    border-color: #555;
+body :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 4px;
 }

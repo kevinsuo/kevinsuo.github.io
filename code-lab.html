@@ -1,424 +1,82 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html>
-  <head>
-    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-    <title>Cloud Data and Edge Systems Lab</title>
-  <link rel="stylesheet" href="toggle.css">
-<link rel="stylesheet" href="dark-mode.css">
-  </head>
-
-<style>
-  table {
-    border-collapse: collapse;
-  }
-  th, td {
-    border: 1px solid #ccc;
-    padding: 10px;
-    text-align: left;
-  }
-  tr:nth-child(even) {
-    background-color: #fff;
-  }
-  tr:nth-child(odd) {
-    background-color: #fff;
-  }            
-</style>
-
-
-
-
-  <body link="#9805ff">
-  <div class="toggle-container">
-      <label class="toggle-switch">
-          <input type="checkbox" id="darkModeToggle">
-          <span class="slider"></span>
-      </label>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet the students of the Cloud, Data and Edge Systems Lab at Kennesaw State University. Research in efficient language models, time-series learning, and Edge AI.">
+  <title>CODE Systems Lab | Students & Research</title>
+  <link rel="icon" href="./favicon.ico">
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="TOP">
+  <div class="container">
+    <div class="header-bar">
+    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html">About</a>
+<a href="./publication.html">Publications</a>
+<a href="./teaching.html">Teaching</a>
+<a href="./code-lab.html" aria-current="page">CODE Lab</a>
+<a href="./opensource.html">Grants & Impact</a>
+<a href="./professional.html">Service</a>
+<a href="./travel.html">Travel</a>
+<a href="./resources.html">Resources</a></nav>
+      <div class="header-actions">
+        <span class="institution">Kennesaw State University</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+      </div>
+    </div>
   </div>
-    <meta content="MSHTML 6.00.2900.2668" name="GENERATOR">
-    <img src="./ksuo_homepage_files/logo.png" border="1" align="left" hspace="15"
-      height="180"
-      width="260">
-    <h2><font color="#872546">CODE: <u>C</u>l<u>o</u>ud, <u>D</u>ata and <u>E</u>dge
-        Systems Lab</font></h2>
-    <p> The CODE Lab aims to explore in-depth understanding of Cloud, BigData
-      and Edge computing systems and related services, and develop advanced
-      technologies to enhance the system performance, reliability and
-      scalability. The research was supported in part by Kennesaw State University and National Science
-      Foundation. </p>
-    <p> The CODE Lab is located in the room 2033, J building of Marietta campus. </p>
-    <br>
-    <br>
-    <p> </p>
-    <hr size="3">
-    <h3><font color="#872546">$ ls news </font></h3>
-    <dl>
-      Dr. Suo is looking for motivated students to work with. If you are interested, please drop Dr. Suo an email. GRA or undergraduate RA requirement and paperwork, please check <a href="https://drive.google.com/open?id=1dvRmZtYIho0gkjShhIkht5bQKH8_w_A302N5zBExk00" style="color:#00ABA4">this</a>, and <a href="./code-lab-files/Hiring of GRAs Fall 2020.pdf" style="color:#00ABA4">this</a>. 
-      <!--
-  <ul>       <li>A's paper "Semantic-aware Workflow Construction and Analysis for Distributed Data Analytic Systems" was accepted by ACM HPDC 2019 (acceptance rate 21%).</li>   <li>B's paper "Scalable Distributed DL Training: Batching Communcation and Computation" was accepted by AAAI 2019 (acceptance rate 16.2%).   </li>  </ul>-->
-    </dl>
-    <hr>
-    
-
-    <h3><font color="#872546">$ ls people </font></h3>
-<table style="width:100%">
-  <tr align="left">
-    <th>Faculty</th>
-    <th>Graduate students</th> 
-    <th>Undergraduate students</th>
-    <th>Alumni</th>
-  </tr>
-  <tr>
-    <td style="width:20%"><a href="https://kevinsuo.github.io/index.html" style="color:#00ABA4">Dr. Suo</a></td>
-    <td style="width:30%">
-            <li>Ernst Fanfan (Spring 2020)</li>
-            <li>Saisangararamaleengam Alagapan (Spring 2020)</li>
-            <li>Kousalya Banka (Fall 2020, Spring 2021)</li>
-            <li>Pranathi Addula (Summer 2022, Fall 2022)</li>
-            <li>Haishen Dai (Fall 2022)</li>
-            <li>Divya Rayana (Spring 2023)</li>
-            <li>Tanuja Gannavarapu (Spring 2023, Summer 2023)</li>
-            <li>Long Vu (Fall 2023, Spring 2024, Summer 2024, Fall 2024, Spring 2025, Summer 2025, Fall 2025, Spring 2026, Summer 2026, Fall 2026, Spring 2027)</li>
-            <li>Nobel Dhar (Fall 2023, Spring 2024, Summer 2024, Fall 2024, Spring 2025, Summer 2025, Fall 2025, Spring 2026, Summer 2026, Fall 2026, Spring 2027)</li>
-            <li>Md Romyull Islam (Fall 2023, Spring 2024, Summer 2024, Fall 2024, Spring 2025, Summer 2025, Fall 2025, Spring 2026, Summer 2026, Fall 2026, Spring 2027)</li>
-            <li>Arlan Gibson (Fall 2025)</li>
-            <li>Hieu Nguyen (Fall 2025, Spring 2026, Fall 2026, Spring 2027)</li>
-            <li>Arnab Paul Joy, (Fall 2026, Spring 2027)</li>
-    </td>
-    <td style="width:30%">
-            <li>Justin Duchatellier (Spring 2020, Fall 2020, Spring 2021)</li>
-            <li>Haley Granger (Spring 2020)</li>
-            <li>Tyler Holmes (Fall 2020, Spring 2021, Fall 2021, Spring 2022)</li>
-            <li>Charlie McLarty (Fall 2021, Spring 2022)</li>
-            <li>Leigha Benford (Fall 2021, Spring 2022)</li>
-            <li>Arshia Charkhian (Fall 2022, Spring 2023)</li>
-            <li>Austin Frazier (Fall 2022, Spring 2023)</li>
-            <li>Maurice Palomino (Fall 2024)</li>
-            <li>Marcel Thacker (Fall 2024, Spring 2025)</li>
-    </td>
-    <td style="width:20%">
-            <li>TBA</li>
-    </td>
-  </tr>
-</table>
-    <hr>
-
-
-    <h3><font color="#872546">$ ls publication </font></h3>
-    <a href="https://kevinsuo.github.io/publication.html" style="color:#00ABA4">Publications</a><p>
-    <hr>
-
-
-
-    <h3><font color="#872546">$ ls meeting schedule </font></h3>
-    Every Friday 2-3pm or online discussion via Teams<p>
-    <hr>
-
-
-
-    <h3><font color="#872546">$ ls projects and grants </font></h3>
-
-
-<table style="width:100%">
-  <tr align="left">
-    <th>Project Name</th>
-    <th>Introduction</th> 
-    <th>Case Study/Demo</th>
-  </tr>
-  <tr>
-    <td style="width:20%">
-      Optimizing operating system kernel for high performance container network
-    </td>
-    <td style="width:40%">
-            While the debate on user-space networking and in-kernel networking continues, user-space network stacks will eventually encounter similar issues facing the OS kernel today, when needing to make a tradeoff of throughput and latency, support resource sharing and guarantee performance isolation. Therefore, it is imperative to develop a fundamental understanding of the inefficiencies of commodity OSes in handling packets from high-speed devices and in virtualized networks. This project aims to greatly improve the throughput and latency, especially the tail latency, of the conventional network stack in commodity OSes. Unlike the existing research on optimizing the kernel network stack, this proposed research aims at a holistic study of the OS kernel in packet processing, including interrupt handling, the protocol stack, the thread scheduler, and their complex interplay. It will systematically study three types of bottlenecks: serialization, long critical path and idleness, and identify the causes of throughput loss, degraded average latency and spikes in tail latency.
-    </td>
-    <td style="width:40%">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/d91MSmm6oqY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </td>
-  </tr>
-
-  <tr>
-    <td style="width:20%">
-      Mitigating startup latency via reusing container runtimes
-    </td>
-    <td style="width:40%">
-            During the past few years, serverless computing has changed the paradigm of application development and deployment in the cloud due to its unique advantages, including easy administration, automatic scaling, built-in fault tolerance, etc. Nevertheless, serverless computing is also facing challenges such as long latency due to the container cold start. In this project, we propose HotC, a container-based runtime management framework which leverages the lightweight containers to mitigate the cold start and improve network performance of serverless applications. HotC maintains a live container runtime pool, analyzes the user input or configuration file, and provides available runtime for immediate reuse. Our evaluation results show that HotC introduces negligible overhead and can efficiently improve the performance of various applications in both cloud servers and edge devices.
-    </td>
-    <td style="width:40%">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/QbqObA8jSgw" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </td>
-  </tr>
-
-
-  <tr>
-    <td style="width:20%">
-      System resources utilization of ML/AI on the edge
-    </td>
-    <td style="width:40%">
-            1, AI-benchmark: <p>
-
-            AWS EC2 virtual machine: <a href="./code-lab-files/results/amazon/amazon-ec2.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/amazon/amazon-ec2.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/9A4vcMSYoDw" style="color:#00ABA4">video</a>, <a href="./code-lab-files/results/amazon/cpu.jpg" style="color:#00ABA4">cpu data</a>, <a href="./code-lab-files/results/amazon/mem.jpg" style="color:#00ABA4">mem data</a><p>
-
-            Local virtual machine: <a href="./code-lab-files/results/macbook/1-VM_raw_data.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/macbook/1-VM results.html" style="color:#00ABA4">html data</a>, <a href="https://www.youtube.com/watch?v=YM3eblypUrg" style="color:#00ABA4">video</a><p>
-            
-            Raspberry pi 4: <a href="./code-lab-files/results/rsbp4/2-raspberrypi_200125_1416.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/rsbp4/2-raspberrypi_200125_1416.html" style="color:#00ABA4">html data</a>,  <a href="https://www.youtube.com/watch?v=OlbUcSlc0Uc" style="color:#00ABA4">video</a>, <a href="./code-lab-files/results/rsbp4/cpu.JPG" style="color:#00ABA4">cpu data</a>, <a href="./code-lab-files/results/rsbp4/mem.JPG" style="color:#00ABA4">mem data</a><p>
-            
-            Nvidia TX2: <a href="./code-lab-files/results/tx2/nvidia-chip_200213_2217.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/tx2/nvidia-chip_200213_2217.html" style="color:#00ABA4">html data</a>,  <a href="https://www.youtube.com/watch?v=8nGctnQ4KQo" style="color:#00ABA4">video</a>, <a href="./code-lab-files/results/tx2/cpu.png" style="color:#00ABA4">cpu data</a>, <a href="./code-lab-files/results/tx2/mem.png" style="color:#00ABA4">mem data</a><p>
-
-            Cloud GPU server: <a href="./code-lab-files/results/gpu/ccsegpu4_200810_2228.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/gpu/ccsegpu4_200810_2228.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/qMdC9ejuquM" style="color:#00ABA4">video</a><p>
-
-            2, <a href="https://www.eembc.org/mlmark/" style="color:#00ABA4">MLMark</a>: <p>
-
-            MobileNet Accurancy: <a href="./code-lab-files/results/rsbp4-mlmark/accuracy/mobilenet/rpi-mobilenet-accuracy.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/rsbp4-mlmark/accuracy/mobilenet/rpi-mobilenet-accuracy.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/0KyJZ9Uj2V4" style="color:#00ABA4">video</a><p>
-
-           SSD MobileNet Accurancy: <a href="./code-lab-files/results/rsbp4-mlmark/accuracy/ssdmobilenet/rpi-ssdmobilenet-accuracy.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/rsbp4-mlmark/accuracy/ssdmobilenet/rpi-ssdmobilenet-accuracy.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/utc6TwPuN6w" style="color:#00ABA4">video</a><p>
-
-            ResNet 50 Accurancy: <a href="./code-lab-files/results/rsbp4-mlmark/accuracy/resnet/rpi-resnet-accuracy.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/rsbp4-mlmark/accuracy/resnet/rpi-resnet-accuracy.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/xWH1ZpTy7ao" style="color:#00ABA4">video</a><p>
-
-            MobileNet Throughput: <a href="./code-lab-files/results/rsbp4-mlmark/throughput/mobilenet/rpi-mobilenet-throughput.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/rsbp4-mlmark/throughput/mobilenet/rpi-mobilenet-throughput.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/n1elIYYak0Y" style="color:#00ABA4">video</a><p>
-
-           SSD MobileNet Throughput: <a href="./code-lab-files/results/rsbp4-mlmark/throughput/ssdmobilenet/rpi-ssdmobilenet-throughput.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/rsbp4-mlmark/throughput/ssdmobilenet/rpi-ssdmobilenet-throughput.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/9VSrveWg2a0" style="color:#00ABA4">video</a><p>
-
-            ResNet 50 Throughput: <a href="./code-lab-files/results/rsbp4-mlmark/throughput/resnet/rpi-resnet_50-throughput.nmon" style="color:#00ABA4">raw data</a>,  <a href="./code-lab-files/results/rsbp4-mlmark/throughput/resnet/rpi-resnet_50-throughput.html" style="color:#00ABA4">html data</a>,  <a href="https://youtu.be/BV72T6fqZq0" style="color:#00ABA4">video</a><p>
-    </td>
-    <td style="width:40%">
-           <iframe width="560" height="315" src="https://www.youtube.com/embed/q4evqSAUHf4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </td>
-  </tr>  
-
-
-    <tr>
-    <td style="width:20%">
-      Data-driven execution for low energy edge computing
-    </td>
-    <td style="width:40%">
-            Motivation: Temperature Profile of Raspberry Pi CPU with varying fan powers, <a href="https://www.youtube.com/watch?v=yaH5RhvYW10" style="color:#00ABA4">video</a>, <a href="https://plot.ly/~updowndown/3/#/plot" style="color:#00ABA4">figure</a><p>
-            Temp on Raspberry pi 4: <a href="./code-lab-files/results/rsbp4/temp-aibenchmark.jpg" style="color:#00ABA4">fig</a>,  <a href="./code-lab-files/results/rsbp4/temp-aibenchmark.xlsx" style="color:#00ABA4">raw data</a>,  <a href="https://youtu.be/69rSfLV0fxg" style="color:#00ABA4">video</a><p>
-            Temp with clock frequency on Raspberry pi 4: <a href="./code-lab-files/results/rsbp4/temp-aibenchmark-cpuclock.png" style="color:#00ABA4">fig</a>,  <a href="./code-lab-files/results/rsbp4/temp-aibenchmark-cpuclock.xlsx" style="color:#00ABA4">raw data</a>,  <a href="https://youtu.be/WpeHypFWtEI" style="color:#00ABA4">thermal video</a><p>
-            Temp with heatsink on Raspberry pi 4: <a href="./code-lab-files/results/rsbp4/temp-aibenchmark-heatsink.jpg" style="color:#00ABA4">fig</a>,  <a href="./code-lab-files/results/rsbp4/temp-aibenchmark-heatsink.xlsx" style="color:#00ABA4">raw data</a>,  <a href="https://youtu.be/GUjbQw44M1U" style="color:#00ABA4">thermal video</a>,  <a href="./code-lab-files/results/rsbp4/temp-aibenchmark-heatsink.nmon" style="color:#00ABA4">raw nmon data</a>,  <a href="./code-lab-files/results/rsbp4/temp-aibenchmark-heatsink.html" style="color:#00ABA4">html</a><p>
-    </td>
-    <td style="width:40%">
-           <iframe width="560" height="315" src="https://www.youtube.com/embed/lYZ-k9sQv7o" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </td>
-  </tr> 
-
-
-
-    <tr>
-    <td style="width:20%">
-      Activation Sparsity Opportunities for Compressing General Large Language Models
-    </td>
-    <td style="width:40%">
-            Abstract—Deploying local Al models, such as Large Language Models (LIMs), to edge devices can substantially enhance devices' independent capabilities, alleviate the server's burden, and Lower the response time. Owing to these tremendous potentials, many big tech companies have been actively promoting edge LEM evolution and released several lightweight Small Language Models (SLMs) to bridge this gap. However, SLMs currently only work well on limited real-world applications. We still have huge motivations to deploy more powerful (larger-scale) Al models on edge devices and enhance their smartness level. Unlike the conventional approaches for Al model compression, we investigate from activation sparsity. The activation sparsity method is orthogonal and combinable with existing techniques to maximize compression rate while maintaining great accuracy. According to statistics of open-source LLMs, their Feed-Forward Network (FFN) components typically comprise a large proportion of parameters (around 3). This internal feature ensures that our FFN optimizations would have a better chance of achieving effective compression. Moreover, our findings are beneficial to general LLMs and are not restricted to ReLU-based models. This work systematically investigates the tradeoff between enforcing activation sparsity and perplexity (accuracy) on state- of-the-art LIMs. Our empirical analysis demonstrates that we can obtain around 50% of main memory and computing re- ductions for critical FFN components with negligible accuracy degradation. This extra 50% sparsity does not naturally exist in the current LLMs, which require tuning LLMs' activation outputs by injecting zero-enforcing thresholds. To obtain the benefits of activation sparsity, we provide a guideline for the system architect for LLM prediction and prefetching. Moreover, we further verified the predictability of activation patterns in recent LILMs. The success prediction allows the system to prefetch the necessary weights while omitting the inactive ones and their successors (compress models from the memory's perspective, therefore lowering cache/memory pollution and reducing LLM execution time on resource-constraint edge devices.
-    </td>
-    <td style="width:40%">
-           <img src="./code-lab-files/nobel.jpg"
-              alt="">
-    </td>
-  </tr> 
-
-
-
-    <tr>
-    <td style="width:20%">
-      Characterizing and Understanding the Performance of Small Language Models on Edge Devices
-    </td>
-    <td style="width:40%">
-            Abstract—In recent years, significant advancements in com- puting power, data richness, algorithmic development, and the growing demand for applications have catalyzed the rapid emergence and proliferation of large language models (LLMs) across various scenarios. Concurrently, factors such as computing resource limitations, cost considerations, real-time application requirements, task-specific customization, and privacy concerns have also driven the development and deployment of small language models (SLMs). Unlike extensively researched and widely deployed LLMs in the cloud, the performance of SLM workloads and their resource impact on edge environments remain poorly understood. More detailed studies will have to be carried out to understand the advantages, constraints, performances, and resource consumption in different settings of the edge. This paper addresses this gap by comprehensively analyzing representative SLMs on edge platforms. Initially, we provide a summary of contemporary edge hardware and popular SLMs. Subsequently, we quantitatively evaluate several widely used SLMs, including TinyLlama, Phi-3, Llama-3, etc., on popular edge platforms such as Raspberry Pi, Nvidia Jetson Orin, and Mac mini. Our findings reveal that the interaction between different hardware and SLMs can significantly impact edge AI workloads while introducing non-negligible overhead. Our exper- iments demonstrate that variations in performance and resource usage might constrain the workload capabilities of specific models and their feasibility on edge platforms. Therefore, users must judiciously match appropriate hardware and models based on the requirements and characteristics of the edge environment to avoid performance bottlenecks and optimize the utility of edge computing capabilities.
-    </td>
-    <td style="width:40%">
-           <img src="./code-lab-files/romyull.jpg"
-              alt="" style="width: 590px; height: 430px;">
-    </td>
-  </tr> 
-
-
-
-</table>
-      
-
-    <a href="./code-lab-files/spring2020.pdf" style="color:#00ABA4">CCSE Spring 2020</a><p>
-    <a href="./code-lab-files/suntrust-2020.pdf" style="color:#00ABA4">Sun Trust 2020</a><p>
-    </p>
-    <hr size="3">
-
-    <h3><font color="#872546">$ ls equipments </font></h3>
-    <table border="0" width="100%">
-      <tbody>
-        <tr>
-          <td style="text-align: center;">Raspberry pi 4</td>
-          <td style="text-align: center; width: 186.9px;">Arduino<br>
-          </td>
-          <td style="text-align: center; width: 219.017px;">Nvidia Jetson TX2<br>
-          </td>
-          <td style="text-align: center; width: 237px;">Google Coral<br>
-          </td>
-        </tr>
-        <tr>
-          <td style="width: 188.633px; text-align: center;"><img src="./code-lab-files/raspberrypi.jpg"
-              alt=""
-              style="width: 129px; height: 185px;"></td>
-          <td style="text-align: center;"><img src="./code-lab-files/arduino.jpg"
-              alt=""
-              style="width: 185px; height: 148px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/nvidia-jetson.jpg"
-              alt=""
-              style="width: 189px; height: 113px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/google-coral.jpg"
-              alt=""
-              style="width: 221px; height: 152px;">
-          </td>
-        </tr>
-
-        <tr style="text-align: center; height: 50px;">
-        </tr>
-
-        <tr>
-          <td style="text-align: center;">Thermal camera</td>
-          <td style="text-align: center; width: 186.9px;">Programming fan<br>
-          </td>
-          <td style="text-align: center; width: 219.017px;">OTII ACE PRO<br>
-          </td>
-          <td style="text-align: center; width: 237px;">Precision 3680 Tower (836 AI TOPS)<br>
-          </td>
-        </tr>
-        <tr>
-          <td style="width: 188.633px; text-align: center;"><img src="./code-lab-files/flir.jpg"
-              alt=""
-              style="width: 129px; height: 185px;"></td>
-          <td style="text-align: center;"><img src="./code-lab-files/fan.jpg"
-              alt=""
-              style="width: 185px; height: 148px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/OTII-ACE-PRO.webp"
-              alt=""
-              style="width: 189px; height: 113px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/dell-server.png"
-              alt=""
-              style="width: 221px; height: 152px;">
-          </td>
-        </tr>
-
-
-        <tr style="text-align: center; height: 50px;">
-        </tr>
-
-        <tr>
-          <td style="text-align: center;">Nvidia Jetson AGX Orin (275 AI TOPS)</td>
-          <td style="text-align: center; width: 186.9px;">Mac mini (3x M1, 1x M4, 1x M5 pro)<br>
-          </td>
-          <td style="text-align: center; width: 219.017px;">NVIDIA Jetson Orin NX 16GB (100 AI TOPS)<br>
-          </td>
-          <td style="text-align: center; width: 237px;">iPhone<br>
-          </td>
-        </tr>
-        <tr>
-          <td style="width: 188.633px; text-align: center;"><img src="./code-lab-files/nv-AGX-Orin.jpeg"
-              alt=""
-              style="width: 129px; height: 185px;"></td>
-          <td style="text-align: center;"><img src="./code-lab-files/mac-mini.png"
-              alt=""
-              style="width: 185px; height: 148px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/nv-Jetson-Orin-NX.png"
-              alt=""
-              style="width: 189px; height: 113px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/iPhone.jpg"
-              alt=""
-              style="width: 100px; height: 152px;">
-          </td>
-        </tr>
-
-
-     <tr style="text-align: center; height: 50px;">
-        </tr>
-
-        <tr>
-          <td style="text-align: center;">Android phones (Oneplus 15)</td>
-          <td style="text-align: center; width: 186.9px;">NVIDIA Jetson AGX Thor Developer Kit (2070 TOPS)<br>
-          </td>
-          <td style="text-align: center; width: 219.017px;">more<br>
-          </td>
-          <td style="text-align: center; width: 237px;">more<br>
-          </td>
-        </tr>
-        <tr>
-          <td style="width: 188.633px; text-align: center;"><img src="./code-lab-files/android.png"
-              alt=""
-              style="width: 220px; height: 185px;"></td>
-          <td style="text-align: center;"><img src="./code-lab-files/agx-thor.jpg"
-              alt=""
-              style="width: 185px; height: 148px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/tba.jpg"
-              alt=""
-              style="width: 189px; height: 113px;">
-          </td>
-          <td style="text-align: center;"><img src="./code-lab-files/tba.jpg"
-              alt=""
-              style="width: 221px; height: 152px;">
-          </td>
-        </tr>
-        
-
-      </tbody>
-    </table>
-    <p><br>
-    </p>
-    <hr>
-
-    <h3><font color="#872546">$ ls references </font></h3>
-        Purchase related links: <p>
-        <a href="https://kevinsuo.github.io/resources/CCSE-Purchasing-Policy- and-Guidelines.pdf" style="color:#00ABA4">CCSE Purchasing Policy and Guidelines</a><p>
-        <a href="https://solutions.sciquest.com/apps/Router/Login?OrgName=Georgia&URL=" style="color:#00ABA4">Team Georgia Marketplace Quote Website</a><p>
-        <p>KSU suppliers:</p>  
-        <img src="./code-lab-files/supplier.png"
-              alt=""
-              style="width: 1000px;"><p></p>  
-        Faculty evaluation links: <p>
-        <a href="https://www.kennesaw.edu/ccse/resources/docs/cs-pt-guidelines-fully-executed-111523.pdf" style="color:#00ABA4">link</a><p>
-        Master or Ph.D. Dissertation related forms: 1. Program of Study -> 2. Committee Approval -> 3. Proposal Approval -> 4. Thesis Defense Outcome<p>
-        <a href="./code-lab-files/cs-phd-handbook.pdf" style="color:#00ABA4">CS-PhD-handbook</a>, <a href="./code-lab-files/phd-timeline.png" style="color:#00ABA4">Ph.D. roadmap</a><p>
-    <hr>
-
-    <p></p>
-<script>
-    const darkModeToggle = document.getElementById('darkModeToggle');
-    const body = document.body;
-    const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
-
-    function setTheme(theme) {
-        body.classList.toggle('dark-mode', theme === 'dark');
-        darkModeToggle.checked = theme === 'dark';
-        localStorage.setItem('darkMode', theme);
-    }
-
-    // Check for saved dark mode preference
-    const savedTheme = localStorage.getItem('darkMode');
-
-    if (savedTheme) {
-        setTheme(savedTheme);
-    } else if (prefersDarkScheme.matches) {
-        setTheme('dark');
-    } else {
-        setTheme('light');
-    }
-
-    darkModeToggle.addEventListener('change', () => {
-        const theme = darkModeToggle.checked ? 'dark' : 'light';
-        setTheme(theme);
-    });
-
-    prefersDarkScheme.addEventListener('change', (e) => {
-        const theme = e.matches ? 'dark' : 'light';
-        // Only change the theme if there is no user preference stored
-        if (!localStorage.getItem('darkMode')) {
-            setTheme(theme);
-        }
-    });
-</script>
-  </body>
+</header>
+<main id="main" class="container page-main lab-page">
+  <div class="page-heading lab-heading"><p class="eyebrow">Kennesaw State University</p><h1>CODE Systems Lab</h1><p><u>C</u>l<u>o</u>ud, <u>D</u>ata and <u>E</u>dge Systems</p></div>
+  <div class="lab-intro"><p>We study the computer systems behind efficient AI, from cloud infrastructure to resource-constrained edge devices. Our students investigate language-model inference, time-series learning, and hardware-aware execution to improve system performance, efficiency, and scalability.</p></div>
+  <nav class="lab-nav" aria-label="Lab sections"><a href="#doctoral-students">Ph.D. students</a><a href="#lab-members">Lab members</a><a href="#facilities">Facilities</a><a href="#lab-information">Lab information</a><a href="#lab-resources">Resources</a></nav>
+  <section class="lab-section" id="doctoral-students" aria-labelledby="doctoral-title">
+    <div class="section-heading"><h2 id="doctoral-title">Ph.D. students</h2><a href="./publication.html">All publications ↗</a></div>
+    <p class="section-intro">Our doctoral students and their current research.</p>
+    <div class="student-grid"><article class="student-card" id="long-vu" aria-labelledby="long-vu-name">
+  <figure class="student-figure"><a class="student-photo-link" href="./code-lab-files/people/phd-long.png" aria-label="Open Long Vu research photo at full size"><img class="student-photo student-photo-long" src="./code-lab-files/people/phd-long.png" alt="Long Vu beside his time-series research presentation at ICTAI 2026" loading="lazy"></a><figcaption>ICTAI 2026 · Boca Raton, Florida</figcaption></figure>
+  <div class="student-card-content"><p class="eyebrow">Ph.D. student</p><h3 id="long-vu-name">Long Vu</h3><p class="student-focus">Time-series foundation models &amp; in-context learning</p><p class="student-bio">Long studies how models learn from temporal context and generalize to new time series. His recent work develops Prior-Data Fitted Networks for forecasting without dataset-specific retraining and examines completeness, co-coverage, and scalability in multivariate time-series data.</p><div class="student-research"><h4>Recent work</h4><ul class="student-work"><li><span class="student-work-venue">ICTAI 2026</span><a href="./ksuo_homepage_files/ictai-2026-1.pdf">In-context forecasting with Prior-Data Fitted Networks <span aria-hidden="true">↗</span></a></li><li><span class="student-work-venue">IPCCC 2025</span><a href="./ksuo_homepage_files/ipccc25-short.pdf">Completeness and co-coverage in time-series data <span aria-hidden="true">↗</span></a></li></ul></div></div>
+</article><article class="student-card" id="nobel-dhar" aria-labelledby="nobel-dhar-name">
+  <figure class="student-figure"><a class="student-photo-link" href="./code-lab-files/people/phd-nobel.jpeg" aria-label="Open Nobel Dhar research photo at full size"><img class="student-photo student-photo-nobel" src="./code-lab-files/people/phd-nobel.jpeg" alt="Nobel Dhar presenting his research at IPCCC 2024" loading="lazy"></a><figcaption>IPCCC 2024 · Research presentation</figcaption></figure>
+  <div class="student-card-content"><p class="eyebrow">Ph.D. student</p><h3 id="nobel-dhar-name">Nobel Dhar</h3><p class="student-focus">Sparse LLM inference &amp; memory-efficient systems</p><p class="student-bio">Nobel investigates how to run large language models when edge-device memory is limited. His work explores activation sparsity and pattern clustering, and develops NeuroPrefetcher, which predicts sparse activity and fetches newly needed weights from storage for memory-constrained inference.</p><div class="student-research"><h4>Recent work</h4><ul class="student-work"><li><span class="student-work-venue">ICPP 2026</span><a href="./ksuo_homepage_files/icpp26.pdf">NeuroPrefetcher: storage-aware sparse LLM inference <span aria-hidden="true">↗</span></a></li><li><span class="student-work-venue">Euro-Par 2025</span><a href="./ksuo_homepage_files/europar-2025.pdf">Activation pattern clustering for sparse LLMs <span aria-hidden="true">↗</span></a></li></ul></div></div>
+</article><article class="student-card" id="romyull-islam" aria-labelledby="romyull-islam-name">
+  <figure class="student-figure"><a class="student-photo-link" href="./code-lab-files/people/phd-romyull.jpeg" aria-label="Open Md Romyull Islam research photo at full size"><img class="student-photo student-photo-romyull" src="./code-lab-files/people/phd-romyull.jpeg" alt="Md Romyull Islam at IEEE MASS 2025 in Chicago" loading="lazy"></a><figcaption>IEEE MASS 2025 · Chicago, Illinois</figcaption></figure>
+  <div class="student-card-content"><p class="eyebrow">Ph.D. student</p><h3 id="romyull-islam-name">Md Romyull Islam</h3><p class="student-focus">Energy-efficient language models at the edge</p><p class="student-bio">Romyull studies the performance, resource footprint, and energy efficiency of small language models on edge platforms. His recent work measures how model architecture and hardware choices affect inference speed, accuracy, and energy use, informing practical model and device selection.</p><div class="student-research"><h4>Recent work</h4><ul class="student-work"><li><span class="student-work-venue">MASS 2025</span><a href="./ksuo_homepage_files/mass25.pdf">Energy footprint and efficiency of edge language models <span aria-hidden="true">↗</span></a></li><li><span class="student-work-venue">IPCCC 2024</span><a href="./ksuo_homepage_files/ipccc24-2.pdf">Small language model performance on edge devices <span aria-hidden="true">↗</span></a></li></ul></div></div>
+</article><article class="student-card" id="arnab-paul-joy" aria-labelledby="arnab-paul-joy-name">
+  <figure class="student-figure"><a class="student-photo-link" href="./code-lab-files/people/phd-arnab.jpeg" aria-label="Open Arnab Paul Joy research photo at full size"><img class="student-photo student-photo-arnab" src="./code-lab-files/people/phd-arnab.jpeg" alt="A group research discussion in the lab" loading="lazy"></a><figcaption>Research discussions · In the lab</figcaption></figure>
+  <div class="student-card-content"><p class="eyebrow">Ph.D. student</p><h3 id="arnab-paul-joy-name">Arnab Paul Joy</h3><p class="student-focus">Hardware-aware Edge AI &amp; heterogeneous scheduling</p><p class="student-bio">Arnab is a new Ph.D. student working on Edge AI optimization. His current research explores lightweight hyperdimensional image classification on Apple silicon, combining custom Arm Neon and SME2 kernels with the Neural Engine. He uses measured execution costs and dynamic programming to divide inference batches across engines running in parallel.</p><div class="student-research"><h4>Research in progress</h4><p class="student-ongoing">Batch-parallel HDC inference across Neon, SME2, and the Neural Engine, with contention-aware scheduling.</p></div></div>
+</article></div>
+  </section>
+  <section class="lab-section" id="lab-members" aria-labelledby="members-title">
+    <div class="section-heading"><h2 id="members-title">Lab members</h2></div>
+    <p class="lab-advisor"><span class="eyebrow">Faculty advisor</span><a href="./index.html">Kevin Suo</a><span>Associate Professor of Computer Science</span></p>
+    <div class="lab-members-grid"><div><h3>Additional graduate researchers</h3><ul class="lab-member-list"><li><span class="lab-member-name">Ernst Fanfan</span><span class="lab-member-terms">Spring 2020</span></li><li><span class="lab-member-name">Saisangararamaleengam Alagapan</span><span class="lab-member-terms">Spring 2020</span></li><li><span class="lab-member-name">Kousalya Banka</span><span class="lab-member-terms">Fall 2020, Spring 2021</span></li><li><span class="lab-member-name">Pranathi Addula</span><span class="lab-member-terms">Summer 2022, Fall 2022</span></li><li><span class="lab-member-name">Haishen Dai</span><span class="lab-member-terms">Fall 2022</span></li><li><span class="lab-member-name">Divya Rayana</span><span class="lab-member-terms">Spring 2023</span></li><li><span class="lab-member-name">Tanuja Gannavarapu</span><span class="lab-member-terms">Spring 2023, Summer 2023</span></li><li><span class="lab-member-name">Arlan Gibson</span><span class="lab-member-terms">Fall 2025</span></li><li><span class="lab-member-name">Hieu Nguyen</span><span class="lab-member-terms">Fall 2025, Spring 2026, Fall 2026, Spring 2027</span></li></ul></div><div><h3>Undergraduate researchers</h3><ul class="lab-member-list"><li><span class="lab-member-name">Justin Duchatellier</span><span class="lab-member-terms">Spring 2020, Fall 2020, Spring 2021</span></li><li><span class="lab-member-name">Haley Granger</span><span class="lab-member-terms">Spring 2020</span></li><li><span class="lab-member-name">Tyler Holmes</span><span class="lab-member-terms">Fall 2020, Spring 2021, Fall 2021, Spring 2022</span></li><li><span class="lab-member-name">Charlie McLarty</span><span class="lab-member-terms">Fall 2021, Spring 2022</span></li><li><span class="lab-member-name">Leigha Benford</span><span class="lab-member-terms">Fall 2021, Spring 2022</span></li><li><span class="lab-member-name">Arshia Charkhian</span><span class="lab-member-terms">Fall 2022, Spring 2023</span></li><li><span class="lab-member-name">Austin Frazier</span><span class="lab-member-terms">Fall 2022, Spring 2023</span></li><li><span class="lab-member-name">Maurice Palomino</span><span class="lab-member-terms">Fall 2024</span></li><li><span class="lab-member-name">Marcel Thacker</span><span class="lab-member-terms">Fall 2024, Spring 2025</span></li></ul></div></div>
+  </section>
+  <section class="lab-section" id="facilities" aria-labelledby="facilities-title">
+    <div class="section-heading"><h2 id="facilities-title">Research facilities</h2></div>
+    <p class="section-intro">Platforms and instruments for studying edge inference, system performance, and energy use.</p>
+    <div class="lab-equipment-grid"><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/raspberrypi.jpg" alt="Raspberry pi 4" loading="lazy"></div><figcaption>Raspberry pi 4</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/arduino.jpg" alt="Arduino" loading="lazy"></div><figcaption>Arduino</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/nvidia-jetson.jpg" alt="Nvidia Jetson TX2" loading="lazy"></div><figcaption>Nvidia Jetson TX2</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/google-coral.jpg" alt="Google Coral" loading="lazy"></div><figcaption>Google Coral</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/flir.jpg" alt="Thermal camera" loading="lazy"></div><figcaption>Thermal camera</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/fan.jpg" alt="Programming fan" loading="lazy"></div><figcaption>Programming fan</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/OTII-ACE-PRO.webp" alt="OTII ACE PRO" loading="lazy"></div><figcaption>OTII ACE PRO</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/dell-server.png" alt="Precision 3680 Tower (836 AI TOPS)" loading="lazy"></div><figcaption>Precision 3680 Tower (836 AI TOPS)</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/nv-AGX-Orin.jpeg" alt="Nvidia Jetson AGX Orin (275 AI TOPS)" loading="lazy"></div><figcaption>Nvidia Jetson AGX Orin (275 AI TOPS)</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/mac-mini.png" alt="Mac mini (3x M1, 1x M4, 1x M5 pro)" loading="lazy"></div><figcaption>Mac mini (3x M1, 1x M4, 1x M5 pro)</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/nv-Jetson-Orin-NX.png" alt="NVIDIA Jetson Orin NX 16GB (100 AI TOPS)" loading="lazy"></div><figcaption>NVIDIA Jetson Orin NX 16GB (100 AI TOPS)</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/iPhone.jpg" alt="iPhone" loading="lazy"></div><figcaption>iPhone</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/android.png" alt="Android phones (Oneplus 15)" loading="lazy"></div><figcaption>Android phones (Oneplus 15)</figcaption></figure><figure class="lab-equipment-item"><div class="lab-equipment-image"><img src="./code-lab-files/agx-thor.jpg" alt="NVIDIA Jetson AGX Thor Developer Kit (2070 TOPS)" loading="lazy"></div><figcaption>NVIDIA Jetson AGX Thor Developer Kit (2070 TOPS)</figcaption></figure></div>
+  </section>
+  <section class="lab-section" id="lab-information" aria-labelledby="lab-information-title">
+    <div class="section-heading"><h2 id="lab-information-title">Lab information</h2></div>
+    <div class="lab-info-grid"><div><h3>Location & meetings</h3><p>Room 2033, J Building · Marietta Campus<br>Friday, 2–3 p.m., or online discussion via Microsoft Teams.</p></div><div><h3>Join the lab</h3><p>Motivated graduate and undergraduate students interested in our research are welcome to contact <a href="mailto:ksuo@kennesaw.edu">ksuo@kennesaw.edu</a>.</p></div></div>
+    <p class="lab-support">Our research is supported in part by Kennesaw State University and the National Science Foundation.</p>
+  </section>
+  <section class="lab-section" id="lab-resources" aria-labelledby="lab-resources-title">
+    <div class="section-heading"><h2 id="lab-resources-title">Lab resources</h2></div>
+    <div class="lab-info-grid"><div><h3>Graduate student resources</h3><p>Program of Study → Committee Approval → Proposal Approval → Thesis Defense Outcome</p><ul class="lab-resource-links"><li><a href="./code-lab-files/cs-phd-handbook.pdf">CS Ph.D. handbook ↗</a></li><li><a href="./code-lab-files/phd-timeline.png">Ph.D. roadmap ↗</a></li></ul></div><div><h3>Lab administration</h3><ul class="lab-resource-links"><li><a href="https://kevinsuo.github.io/resources/CCSE-Purchasing-Policy- and-Guidelines.pdf">CCSE Purchasing Policy and Guidelines ↗</a></li><li><a href="https://solutions.sciquest.com/apps/Router/Login?OrgName=Georgia&URL=">Team Georgia Marketplace Quote Website ↗</a></li><li><a href="./code-lab-files/supplier.png">KSU supplier reference ↗</a></li><li><a href="https://www.kennesaw.edu/ccse/resources/docs/cs-pt-guidelines-fully-executed-111523.pdf">Faculty evaluation guidelines ↗</a></li></ul></div></div>
+  </section>
+</main>
+<footer class="site-footer container">
+  <span>Kevin Suo · Department of Computer Science · Kennesaw State University</span>
+  <a href="#TOP">Back to top ↑</a>
+</footer>
+</body>
 </html>

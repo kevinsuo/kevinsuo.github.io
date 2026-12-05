@@ -1,39 +1,47 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<link rel="stylesheet" href="http://code.jquery.com/mobile/1.3.2/jquery.mobile-1.3.2.min.css">
-<script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>
-<script src="http://code.jquery.com/mobile/1.3.2/jquery.mobile-1.3.2.min.js"></script>
-<link rel="stylesheet" href="toggle.css">
-<link rel="stylesheet" href="dark-mode.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A collection of materials and tools for research, writing, and building systems.">
+  <title>Research Resources | Kevin Suo</title>
+  <link rel="icon" href="./favicon.ico">
+  <script src="./theme.js"></script>
+
+  <link rel="stylesheet" href="./site.css">
 </head>
-
-
-
 <body>
-
-
-
-<div data-role="page" id="pageone">
-  <div class="toggle-container">
-      <label class="toggle-switch">
-          <input type="checkbox" id="darkModeToggle">
-          <span class="slider"></span>
-      </label>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="TOP">
+  <div class="container">
+    <div class="header-bar">
+    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html">About</a>
+<a href="./publication.html">Publications</a>
+<a href="./teaching.html">Teaching</a>
+<a href="./code-lab.html">CODE Lab</a>
+<a href="./opensource.html">Grants & Impact</a>
+<a href="./professional.html">Service</a>
+<a href="./travel.html">Travel</a>
+<a href="./resources.html" aria-current="page">Resources</a></nav>
+      <div class="header-actions">
+        <span class="institution">Kennesaw State University</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+      </div>
+    </div>
   </div>
-
-
-<font color="#000000" align="center">
-<h1>Great Materials to guide research</h1>
-</font>
-
-  <div data-role="content">
-    <div data-role="collapsible">
-      <h1># Conference & Journal</h1>
-      <div data-role="collapsible">
-        <h1>What is good paper?</h1>
-        A good paper will(by OSDI program committee):<br>
-          </p><ul>
+</header>
+<main id="main" class="container page-main resources-page">
+<div class="page-heading"><p class="eyebrow">Kevin Suo · Kennesaw State University</p><h1>Research Resources</h1><p>A collection of materials and tools for research, writing, and building systems.</p></div>
+<nav class="resource-nav" aria-label="Resource categories"><a href="#conference-journal">Conference & Journal</a><a href="#read">Read</a><a href="#write">Write</a><a href="#figure">Figure</a><a href="#slides-talk">Slides & Talk</a><a href="#code">Code</a></nav>
+<div class="resource-content" id="pageone">
+<section class="resource-section" id="conference-journal" aria-labelledby="conference-journal-title"><h2 id="conference-journal-title">Conference & Journal</h2>
+      <div class="resource-group">
+        <h3 id="what-is-good-paper-title">What is good paper?</h3>
+<p>A good paper will(by OSDI program committee):</p><ul>
             <li>Motivate a significant problem</li>
             <li>Propose an interesting, compelling solution</li>
             <li>Demonstrate the practicality and benefits of the solution</li>
@@ -42,163 +50,91 @@
             <li>Clearly articulate the advances beyond previous work</li>
           </ul>
       </div>
-      <div data-role="collapsible">
-        <h1>Conference & Journal list and deadline</h1>
-        <p>1, CCF conference list (2019), <a href="http://kevinsuo.github.io/resources/ccf-2019.pdf" style="color:#00ABA4">link</a>, CCF conference list (2022), <a href="http://kevinsuo.github.io/resources/ccf-2022.pdf" style="color:#00ABA4">link</a> </p>
+      <div class="resource-group">
+        <h3 id="conference-journal-list-and-deadline-title">Conference & Journal list and deadline</h3>
+        <p>1, CCF conference list (2019), <a href="http://kevinsuo.github.io/resources/ccf-2019.pdf">link</a>, CCF conference list (2022), <a href="http://kevinsuo.github.io/resources/ccf-2022.pdf">link</a> </p>
         <p>Hardware: Hot Chips, ISCA, MICRO, HPCA, ASPLOS</p>
         <p>Software: HotOS, OSDI, SOSP, EuroSys, USENIX ATC</p>
-        <p>2, Conference deadline list, <a href="https://docs.google.com/spreadsheets/d/1FIuoSghONTSIdRl1g7o95YlhW1us7mQNLHtmtkIz3bg/edit?usp=sharing" style="color:#00ABA4">link</a>,  <a href="https://ccfddl.com/" style="color:#00ABA4">Worldwide Conference Deadline Countdowns</a></p>
+        <p>2, Conference deadline list, <a href="https://docs.google.com/spreadsheets/d/1FIuoSghONTSIdRl1g7o95YlhW1us7mQNLHtmtkIz3bg/edit?usp=sharing">link</a>,  <a href="https://ccfddl.com/">Worldwide Conference Deadline Countdowns</a></p>
       </div>
-    </div>
-  </div>
-  
+    </section>
 
+    <section class="resource-section" id="read" aria-labelledby="read-title"><h2 id="read-title">Read</h2>
+      <p>1, Stand on the shoulders of giants. <a href="https://scholar.google.com/">Google Scholar</a></p>
+      <p>2, Your personal library of research. <a href="http://www.papersapp.com/">Papers</a></p>
+    </section>
 
-  <div data-role="content">
-    <div data-role="collapsible">
-      <h1># Read</h1>
-      <p>1, Stand on the shoulders of giants. <a href="https://scholar.google.com/" style="color:#00ABA4">Google Scholar</a></p>
-      <p>2, Your personal library of research. <a href="http://www.papersapp.com/" style="color:#00ABA4">Papers</a></p>
-    </div>
-  </div>
+    <section class="resource-section" id="write" aria-labelledby="write-title"><h2 id="write-title">Write</h2>
+      <p>1, A tool for turning low-level, high-school, first impression vocabularies into academic professional vocabulary, <a href="http://www.thesaurus.com/">link</a></p>
+      <p>2, Academic Word List by Averil Coxhead, <a href="https://www.victoria.ac.nz/lals/resources/academicwordlist/publications/AWLmostfreqsublists.pdf">link</a></p>
+      <p>3, Academic Phrasebank, <a href="http://www.tina-freyburg.eu/1/135/resources/document_1053_1.pdf">link</a></p>
+      <p>4, A tool for detecting your repeating phrases, <a href="https://github.com/MrVPlusOne/textVary">link</a></p>
+      <p>5, Research is hard, writing should be easy. <a href="https://www.texpadapp.com/">Texpad</a>(on OS X), and <a href="https://www.zhihu.com/question/19954023">more suggestions</a>(answered in Chinese)</p>
+      <p>6, Use correct words in your paper.<br><a href="http://linggle.com/">Linggle</a> and <a href="http://www.netspeak.org/">Netspeak</a>, more on <a href="https://www.zhihu.com/question/35931336">zhihu</a>(answered in Chinese)</p>
+      <p>7, Little tool to add symbols in Latex.<br><a href="http://detexify.kirelabs.org/classify.html">detexify LaTeX handwritten symbol recognition</a></p>
+      <p>8, How to name a project.<br><a href="http://acronymify.com/">Simply enter your words in the above box and press search to generate a list of possible acronyms. That's it!</a>. Instructions: <a href="https://www.zhihu.com/question/35931336/answer/67049945">link</a>.</p>
 
+    </section>
 
+    <section class="resource-section" id="figure" aria-labelledby="figure-title"><h2 id="figure-title">Figure</h2>
+      <p>1, Beautiful figures in other papers, <a href="https://photos.app.goo.gl/eTl7ANlzCW4ZJlz13">link</a> </p>
+      <p>2, Beautiful graph in code. <a href="http://www.gnuplot.info/">GNUplot</a>, <a href="https://kevinsuo.github.io/resources/paper-figure-example.html">My examples</a>, <a href="https://matplotlib.org/gallery/index.html">Matplotlib</a></p>
+      <p>3, Create precise and beautiful graphics. <a href="https://www.omnigroup.com/omnigraffle">OmniGraffle</a></p>
+      <p>4, Choose a right color. <a href="http://colorbrewer2.org/">colorbrewer2</a>.</p>
+    </section>
 
-  <div data-role="content">
-    <div data-role="collapsible">
-      <h1># Write</h1>
-      <p>1, A tool for turning low-level, high-school, first impression vocabularies into academic professional vocabulary, <a href="http://www.thesaurus.com/" style="color:#00ABA4">link</a></p>
-      <p>2, Academic Word List by Averil Coxhead, <a href="https://www.victoria.ac.nz/lals/resources/academicwordlist/publications/AWLmostfreqsublists.pdf" style="color:#00ABA4">link</a></p>
-      <p>3, Academic Phrasebank, <a href="http://www.tina-freyburg.eu/1/135/resources/document_1053_1.pdf" style="color:#00ABA4">link</a></p>
-      <p>4, A tool for detecting your repeating phrases, <a href="https://github.com/MrVPlusOne/textVary" style="color:#00ABA4">link</a></p>
-      <p>5, Research is hard, writing should be easy. <a href="https://www.texpadapp.com/" style="color:#00ABA4">Texpad</a>(on OS X), and <a href="https://www.zhihu.com/question/19954023" style="color:#00ABA4">more suggestions</a>(answered in Chinese)</p>
-      <p>6, Use correct words in your paper.<br><a href="http://linggle.com/" style="color:#00ABA4">Linggle</a> and <a href="http://www.netspeak.org/" style="color:#00ABA4">Netspeak</a>, more on <a href="https://www.zhihu.com/question/35931336" style="color:#00ABA4">zhihu</a>(answered in Chinese)</p>
-      <p>7, Little tool to add symbols in Latex.<br><a href="http://detexify.kirelabs.org/classify.html" style="color:#00ABA4">detexify LaTeX handwritten symbol recognition</a></p>
-      <p>8, How to name a project.<br><a href="http://acronymify.com/" style="color:#00ABA4">Simply enter your words in the above box and press search to generate a list of possible acronyms. That's it!</a>. Instructions: <a href="https://www.zhihu.com/question/35931336/answer/67049945" style="color:#00ABA4">link</a>.</p>
+    <section class="resource-section" id="slides-talk" aria-labelledby="slides-talk-title"><h2 id="slides-talk-title">Slides & Talk</h2>
+      <p>1, Beautiful slides of other papers, <a href="https://drive.google.com/open?id=18o1MzDgFAB_70QY6Y3DK17NZGZ0CqZLo">link</a></p>
+      <p>2, How to give a good research talk, by Dr. Simon Peyton Jones, Microsoft Research, Cambridge, here are the <a href="http://research.csc.ncsu.edu/nc-caps/internal/giving-a-talk-slides.pdf">slides</a></p>
+      <p>3, Tips for Giving Clear Talks, by Kayvon Fatahalian, <a href="http://graphics.stanford.edu/~kayvonf/misc/cleartalktips.pdf">link</a></p>
+      <p>4, Taming the mess at hardware-software boundary, by Zhong Lin, <a href="http://www.ruf.rice.edu/~mobile/presentation/zhong2017mess.pdf">link</a>.</p>
+    </section>
 
-    </div>
-  </div>
-
-
-
-
-
-
-  <div data-role="content">
-    <div data-role="collapsible">
-      <h1># Figure</h1>
-      <p>1, Beautiful figures in other papers, <a href="https://photos.app.goo.gl/eTl7ANlzCW4ZJlz13" style="color:#00ABA4">link</a> </p>
-      <p>2, Beautiful graph in code. <a href="http://www.gnuplot.info/" style="color:#00ABA4">GNUplot</a>, <a href="https://kevinsuo.github.io/resources/paper-figure-example.html" style="color:#00ABA4">My examples</a>, <a href="https://matplotlib.org/gallery/index.html" style="color:#00ABA4">Matplotlib</a></p>
-      <p>3, Create precise and beautiful graphics. <a href="https://www.omnigroup.com/omnigraffle" style="color:#00ABA4">OmniGraffle</a></p>
-      <p>4, Choose a right color. <a href="http://colorbrewer2.org/" style="color:#00ABA4">colorbrewer2</a>.</p>
-    </div>
-  </div>
-
-
-
-
-
-  <div data-role="content">
-    <div data-role="collapsible">
-      <h1># Slides & Talk</h1>
-      <p>1, Beautiful slides of other papers, <a href="https://drive.google.com/open?id=18o1MzDgFAB_70QY6Y3DK17NZGZ0CqZLo" style="color:#00ABA4">link</a></p>
-      <p>2, How to give a good research talk, by Dr. Simon Peyton Jones, Microsoft Research, Cambridge, here are the <a href="http://research.csc.ncsu.edu/nc-caps/internal/giving-a-talk-slides.pdf" style="color:#00ABA4">slides</a></p>
-      <p>3, Tips for Giving Clear Talks, by Kayvon Fatahalian, <a href="http://graphics.stanford.edu/~kayvonf/misc/cleartalktips.pdf" style="color:#00ABA4">link</a></p>
-      <p>4, Taming the mess at hardware-software boundary, by Zhong Lin, <a href="http://www.ruf.rice.edu/~mobile/presentation/zhong2017mess.pdf" style="color:#00ABA4">link</a>.</p>
-    </div>
-  </div>
-
-
-
-
-  <div data-role="content">
-    <div data-role="collapsible">
-      <h1># Code</h1>
-      <div data-role="collapsible">
-        <h1>Benchmarks</h1>
-        <p>1, Every system needs a benchmark, <a href="https://docs.google.com/document/d/1K2t9fQFZjla6whBoUPU12iEjAAOWiA8ORSDPdsfAyLk/edit?usp=sharing" style="color:#00ABA4">link</a></p>
-        <p>2, Server Benchmarking and Design with CloudSuite 3.0. <a href="http://kevinsuo.github.io/resources/2017-CloudSuite-DATE-Talk.pdf" style="color:#00ABA4">Slides</a>, <a href="https://github.com/parsa-epfl/cloudsuite" style="color:#00ABA4">Source codes</a></p>
-        <p>3, A configurable experimental environment for large-scale cloud research. <a href="https://www.chameleoncloud.org/" style="color:#00ABA4">chameleoncloud</a>.</p>
+    <section class="resource-section" id="code" aria-labelledby="code-title"><h2 id="code-title">Code</h2>
+      <div class="resource-group">
+        <h3 id="benchmarks-title">Benchmarks</h3>
+        <p>1, Every system needs a benchmark, <a href="https://docs.google.com/document/d/1K2t9fQFZjla6whBoUPU12iEjAAOWiA8ORSDPdsfAyLk/edit?usp=sharing">link</a></p>
+        <p>2, Server Benchmarking and Design with CloudSuite 3.0. <a href="http://kevinsuo.github.io/resources/2017-CloudSuite-DATE-Talk.pdf">Slides</a>, <a href="https://github.com/parsa-epfl/cloudsuite">Source codes</a></p>
+        <p>3, A configurable experimental environment for large-scale cloud research. <a href="https://www.chameleoncloud.org/">chameleoncloud</a>.</p>
       </div>
 
-
-      <div data-role="collapsible">
-        <h1>Kernel</h1>
-        <p>1, Dive into BPF: a list of reading material, <a href="https://qmonnet.github.io/whirl-offload/2016/09/01/dive-into-bpf/" style="color:#00ABA4">link</a></p>
-        <p>2, The Linux kernel diagram from Wikipedia, <a href="http://kevinsuo.github.io/resources/Linux_kernel_map.png" style="color:#00ABA4">link</a></p>
+      <div class="resource-group">
+        <h3 id="kernel-title">Kernel</h3>
+        <p>1, Dive into BPF: a list of reading material, <a href="https://qmonnet.github.io/whirl-offload/2016/09/01/dive-into-bpf/">link</a></p>
+        <p>2, The Linux kernel diagram from Wikipedia, <a href="http://kevinsuo.github.io/resources/Linux_kernel_map.png">link</a></p>
       </div>
 
-
-      <div data-role="collapsible">
-        <h1>Monitoring & Tracing</h1>
-        <p>1, Get system info with one command. <a href="https://github.com/smxi/inxi" style="color:#00ABA4">inxi</a>. Instructions: <a href="https://www.tecmint.com/inxi-command-to-find-linux-system-information/" style="color:#00ABA4">url</a>.  </p>
-        <p>2, Nigel's performance Monitor for Linux. <a href="http://nmon.sourceforge.net/pmwiki.php" style="color:#00ABA4">Nmon</a>.</p>
-        <p>3, Lightweight terminal-based multicore CPU usage monitor. <a href="https://github.com/aclements/cpubars" style="color:#00ABA4">cpurbars</a>, <a href="https://www.youtube.com/watch?v=J31uD_g_3J0" style="color:#00ABA4">video</a>.</p>
-        <p>4, CPU and Cache topology in Linux. <a href="https://github.com/RRZE-HPC/likwid" style="color:#00ABA4">Source code</a>, <a href="http://xmodulo.com/identify-cpu-processor-architecture-linux.html" style="color:#00ABA4">How to use it</a>.</p>
+      <div class="resource-group">
+        <h3 id="monitoring-tracing-title">Monitoring & Tracing</h3>
+        <p>1, Get system info with one command. <a href="https://github.com/smxi/inxi">inxi</a>. Instructions: <a href="https://www.tecmint.com/inxi-command-to-find-linux-system-information/">url</a>.  </p>
+        <p>2, Nigel's performance Monitor for Linux. <a href="http://nmon.sourceforge.net/pmwiki.php">Nmon</a>.</p>
+        <p>3, Lightweight terminal-based multicore CPU usage monitor. <a href="https://github.com/aclements/cpubars">cpurbars</a>, <a href="https://www.youtube.com/watch?v=J31uD_g_3J0">video</a>.</p>
+        <p>4, CPU and Cache topology in Linux. <a href="https://github.com/RRZE-HPC/likwid">Source code</a>, <a href="http://xmodulo.com/identify-cpu-processor-architecture-linux.html">How to use it</a>.</p>
         <p>5, lstopo: show the CPU cache and logical CPU layout</p>
       </div>
 
-
-      <div data-role="collapsible">
-        <h1>Networks</h1>
-        <p>1, The state-of-the-art research on linux network, <a href="https://netdevconf.org/" style="color:#00ABA4">netdevconf</a>, <a href="https://www.youtube.com/channel/UCribHdOMgiD5R3OUDgx2qTg/videos" style="color:#00ABA4">video</a>, <a href="http://vger.kernel.org/lpc-networking.html" style="color:#00ABA4">Linux Plumbers Conference 2018</a>  </p>
-        <p>2, Traffic Control HOWTO, <a href="http://linux-ip.net/articles/Traffic-Control-HOWTO/" style="color:#00ABA4">link</a><br>
-Linux Advanced Routing &amp; Traffic Control HOWTO, <a href="http://lartc.org/lartc.html" style="color:#00ABA4">link</a><br>
-Linux Advanced Routing &amp; Traffic Control HOWTO (Chinese version), <a href="http://lartc.org/LARTC-zh_CN.GB2312.pdf" style="color:#00ABA4">link</a><br>
-Linux Packet processing flow chart, <a href="http://kevinsuo.github.io/resources/PacketFlow.png" style="color:#00ABA4">link</a><br></p>
+      <div class="resource-group">
+        <h3 id="networks-title">Networks</h3>
+        <p>1, The state-of-the-art research on linux network, <a href="https://netdevconf.org/">netdevconf</a>, <a href="https://www.youtube.com/channel/UCribHdOMgiD5R3OUDgx2qTg/videos">video</a>, <a href="http://vger.kernel.org/lpc-networking.html">Linux Plumbers Conference 2018</a>  </p>
+        <p>2, Traffic Control HOWTO, <a href="http://linux-ip.net/articles/Traffic-Control-HOWTO/">link</a><br>
+Linux Advanced Routing &amp; Traffic Control HOWTO, <a href="http://lartc.org/lartc.html">link</a><br>
+Linux Advanced Routing &amp; Traffic Control HOWTO (Chinese version), <a href="http://lartc.org/LARTC-zh_CN.GB2312.pdf">link</a><br>
+Linux Packet processing flow chart, <a href="http://kevinsuo.github.io/resources/PacketFlow.png">link</a><br></p>
       </div>
 
-
-      <div data-role="collapsible">
-        <h1>Tools</h1>
-        <p>1, Build your own IDE. VIM, <a href="https://github.com/yangyangwithgnu/use_vim_as_ide" style="color:#00ABA4">use vim as IDE</a>(in Chinese); more suggestions on <a href="https://www.zhihu.com/question/20151659" style="color:#00ABA4">zhihu</a>(answered in Chinese); or <a href="https://github.com/spf13/spf13-vim" style="color:#00ABA4">Steve Francia's Vim Distribution</a> in Github(more than 7000 stars).</p>
-        <p>2, Make your terminal beautiful. <a href="https://github.com/robbyrussell/oh-my-zsh" style="color:#00ABA4">oh-my-zsh</a></p>
-        <p>3, A good shell for you. <a href="https://fishshell.com/" style="color:#00ABA4">fish shell</a></p>
-        <p>4, World's #1 choice for GC analysis. <a href="http://gceasy.io/index.jsp" style="color:#00ABA4">GCeasy</a>.</p>
+      <div class="resource-group">
+        <h3 id="tools-title">Tools</h3>
+        <p>1, Build your own IDE. VIM, <a href="https://github.com/yangyangwithgnu/use_vim_as_ide">use vim as IDE</a>(in Chinese); more suggestions on <a href="https://www.zhihu.com/question/20151659">zhihu</a>(answered in Chinese); or <a href="https://github.com/spf13/spf13-vim">Steve Francia's Vim Distribution</a> in Github(more than 7000 stars).</p>
+        <p>2, Make your terminal beautiful. <a href="https://github.com/robbyrussell/oh-my-zsh">oh-my-zsh</a></p>
+        <p>3, A good shell for you. <a href="https://fishshell.com/">fish shell</a></p>
+        <p>4, World's #1 choice for GC analysis. <a href="http://gceasy.io/index.jsp">GCeasy</a>.</p>
       </div>
-    </div>
-  </div>
-
-
-</div> 
-
-<script>
-    const darkModeToggle = document.getElementById('darkModeToggle');
-    const body = document.body;
-    const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
-
-    function setTheme(theme) {
-        body.classList.toggle('dark-mode', theme === 'dark');
-        darkModeToggle.checked = theme === 'dark';
-        localStorage.setItem('darkMode', theme);
-    }
-
-    // Check for saved dark mode preference
-    const savedTheme = localStorage.getItem('darkMode');
-
-    if (savedTheme) {
-        setTheme(savedTheme);
-    } else if (prefersDarkScheme.matches) {
-        setTheme('dark');
-    } else {
-        setTheme('light');
-    }
-
-    darkModeToggle.addEventListener('change', () => {
-        const theme = darkModeToggle.checked ? 'dark' : 'light';
-        setTheme(theme);
-    });
-
-    prefersDarkScheme.addEventListener('change', (e) => {
-        const theme = e.matches ? 'dark' : 'light';
-        // Only change the theme if there is no user preference stored
-        if (!localStorage.getItem('darkMode')) {
-            setTheme(theme);
-        }
-    });
-</script>
+    </section>
+</div>
+</main>
+<footer class="site-footer container">
+  <span>Kevin Suo · Department of Computer Science · Kennesaw State University</span>
+  <a href="#TOP">Back to top ↑</a>
+</footer>
 </body>
 </html>
-
-
-

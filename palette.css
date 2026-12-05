@@ -1,0 +1,27 @@
+/* KSU Gold and Black: https://campus.kennesaw.edu/offices-services/stratcomm/branding/logo-color-guidelines/color-guidelines.php */
+:root {
+  color-scheme: light;
+  --ksu-gold: #ffc629;
+  --ksu-black: #000000;
+  --bg: #ffffff;
+  --surface: #f5f5f3;
+  --text: #242424;
+  --muted: #626262;
+  --accent: #242424;
+  --accent-soft: #fff6d6;
+  --border: #e4e1d9;
+  --warm: #715000;
+  --focus: #715000;
+}
+:root[data-theme='dark'], body.dark-mode {
+  color-scheme: dark;
+  --bg: #141414;
+  --surface: #202020;
+  --text: #f5f5f3;
+  --muted: #b4b4ae;
+  --accent: #ffc629;
+  --accent-soft: #2c2615;
+  --border: #3a372e;
+  --warm: #ffc629;
+  --focus: #ffc629;
+}
