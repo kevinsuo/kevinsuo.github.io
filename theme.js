@@ -22,6 +22,19 @@
   applyTheme(preference || (system.matches ? 'dark' : 'light'));
   document.addEventListener('DOMContentLoaded', () => {
     applyTheme(root.dataset.theme);
+    const header = document.querySelector('.site-header');
+    if (header) {
+      // Keep anchors and the profile clear of the header, including wrapped mobile navigation.
+      const updateHeaderHeight = () => {
+        root.style.setProperty('--site-header-height', `${Math.ceil(header.getBoundingClientRect().height)}px`);
+      };
+      updateHeaderHeight();
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(updateHeaderHeight).observe(header);
+      } else {
+        window.addEventListener('resize', updateHeaderHeight);
+      }
+    }
     document.getElementById('themeToggle')?.addEventListener('click', () => {
       preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
       applyTheme(preference);
