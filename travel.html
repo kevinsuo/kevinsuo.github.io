@@ -2,20 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Kevin Suo’s travel photo journal: places, people, and moments beyond the lab, from 2012 to 2022.">
   <title>Travel · A Photo Journal | Kevin Suo</title>
   <link rel="icon" href="./favicon.ico">
-  <script src="./theme.js"></script>
-  <link rel="stylesheet" href="./site.css">
+  <script src="./theme.js?v=3"></script>
+  <link rel="stylesheet" href="./palette.css?v=3">
+  <link rel="stylesheet" href="./site.css?v=4">
   <script src="./travel-gallery.js" defer></script>
 </head>
-<body>
+<body id="TOP">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="TOP">
+<header class="site-header">
   <div class="container">
     <div class="header-bar">
-    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html">About</a>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="./index.html">About</a>
 <a href="./publication.html">Publications</a>
 <a href="./teaching.html">Teaching</a>
 <a href="./code-lab.html">CODE Lab</a>
@@ -25,7 +27,7 @@
 <a href="./resources.html">Resources</a></nav>
       <div class="header-actions">
         <span class="institution">Kennesaw State University</span>
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
           <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
           <span class="theme-label">Light</span>
@@ -39,7 +41,7 @@
   <div class="travel-toolbar"><div class="travel-filters" role="group" aria-label="Filter journeys by year" hidden><button type="button" class="travel-filter" data-year="all" aria-pressed="true">All journeys</button><button type="button" class="travel-filter" data-year="2022" aria-pressed="false">2022</button><button type="button" class="travel-filter" data-year="2021" aria-pressed="false">2021</button><button type="button" class="travel-filter" data-year="2020" aria-pressed="false">2020</button><button type="button" class="travel-filter" data-year="2019" aria-pressed="false">2019</button><button type="button" class="travel-filter" data-year="2018" aria-pressed="false">2018</button><button type="button" class="travel-filter" data-year="2017" aria-pressed="false">2017</button><button type="button" class="travel-filter" data-year="2016" aria-pressed="false">2016</button><button type="button" class="travel-filter" data-year="2015" aria-pressed="false">2015</button><button type="button" class="travel-filter" data-year="2014" aria-pressed="false">2014</button><button type="button" class="travel-filter" data-year="2013" aria-pressed="false">2013</button><button type="button" class="travel-filter" data-year="2012" aria-pressed="false">2012</button></div><p class="travel-result-count" id="travelResultCount" role="status" aria-live="polite">20 journeys · 80 photographs</p></div>
   <div class="travel-albums" id="travelAlbums"><article class="travel-album" id="jasper-2022" data-year="2022" aria-labelledby="jasper-2022-title">
   <div class="travel-album-heading"><h2 id="jasper-2022-title">Jasper</h2><span class="travel-year">2022</span></div>
-  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/jasper/jasper-1.jpg" data-caption="Mountain" aria-label="View Mountain · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-1.jpg" alt="Mountain · Jasper" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">Mountain</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-2.jpg" data-caption="Blue sky" aria-label="View Blue sky · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-2-s.jpg" alt="Blue sky · Jasper" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-3.jpg" data-caption="Farm land" aria-label="View Farm land · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-3-s.jpg" alt="Farm land · Jasper" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-4.jpg" data-caption="Country road" aria-label="View Country road · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-4-s.jpg" alt="Country road · Jasper" width="612" height="612" loading="lazy" decoding="async"></a></div>
+  <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/jasper/jasper-1.jpg" data-caption="Mountain" aria-label="View Mountain · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-1.jpg" alt="Mountain · Jasper" width="612" height="612" loading="eager" decoding="async"><span class="travel-photo-caption">Mountain</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-2.jpg" data-caption="Blue sky" aria-label="View Blue sky · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-2-s.jpg" alt="Blue sky · Jasper" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-3.jpg" data-caption="Farm land" aria-label="View Farm land · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-3-s.jpg" alt="Farm land · Jasper" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/jasper/jasper-4.jpg" data-caption="Country road" aria-label="View Country road · Jasper, 2022"><img src="./ksuo_travel_files/jasper/jasper-4-s.jpg" alt="Country road · Jasper" width="612" height="612" loading="lazy" decoding="async"></a></div>
 </article><article class="travel-album" id="san-francisco-2021" data-year="2021" aria-labelledby="san-francisco-2021-title">
   <div class="travel-album-heading"><h2 id="san-francisco-2021-title">San Francisco</h2><span class="travel-year">2021</span></div>
   <div class="travel-photo-grid"><a class="travel-photo travel-photo-cover" href="./ksuo_travel_files/sanf/1.jpg" data-caption="San Francisco inner city" aria-label="View San Francisco inner city · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/1.jpg" alt="San Francisco inner city · San Francisco" width="612" height="612" loading="lazy" decoding="async"><span class="travel-photo-caption">San Francisco inner city</span><span class="travel-photo-count">4 photos</span></a><a class="travel-photo" href="./ksuo_travel_files/sanf/2.jpg" data-caption="Apple store outside" aria-label="View Apple store outside · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/2-s.jpg" alt="Apple store outside · San Francisco" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/sanf/3.jpg" data-caption="Street flower" aria-label="View Street flower · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/3-s.jpg" alt="Street flower · San Francisco" width="612" height="612" loading="lazy" decoding="async"></a><a class="travel-photo" href="./ksuo_travel_files/sanf/4.jpg" data-caption="Bayfront Park" aria-label="View Bayfront Park · San Francisco, 2021"><img src="./ksuo_travel_files/sanf/4-s.jpg" alt="Bayfront Park · San Francisco" width="612" height="612" loading="lazy" decoding="async"></a></div>

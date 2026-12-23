@@ -1,0 +1,62 @@
+.record-section {
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.record-section + .record-section { margin-top: 3rem; }
+.record-section > a[name] { display: block; }
+.record-section ul { list-style: none; margin: 0; padding: 0; }
+.record-section h3 { margin: 0; font: 600 1.0625rem/1.5 var(--sans); }
+
+.grant-list li {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr) 7rem;
+  grid-template-areas: "date details amount";
+  align-items: baseline;
+  gap: .25rem .75rem;
+  padding-block: 1rem;
+}
+.grant-list li + li, .contribution + .contribution, .service-year + .service-year {
+  border-top: 1px solid var(--border);
+}
+.grant-list li:first-child { padding-top: 0; }
+.grant-list li > div { grid-area: details; }
+.grant-list time, .grant-amount { font-variant-numeric: tabular-nums; }
+.grant-list time { grid-area: date; color: var(--muted); font-size: .875rem; }
+.grant-list strong { font-weight: 600; }
+.grant-list p { margin: .25rem 0 0; font-size: .875rem; color: var(--muted); }
+.grant-amount { grid-area: amount; text-align: right; color: var(--warm); font-weight: 600; }
+
+.contribution, .service-year {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: .625rem .75rem;
+  padding-bottom: 1.5rem;
+}
+.contribution + .contribution, .service-year + .service-year { padding-top: 1.5rem; }
+.contribution-project { color: var(--warm); font-weight: 600; }
+.contribution-project span { display: block; font-size: .875rem; font-weight: 400; color: var(--muted); }
+.contribution p { margin: .625rem 0 0; max-width: 85ch; }
+.contribution p:last-child { font-size: .9rem; color: var(--muted); }
+
+.service-year h3 { font: 400 2rem/1 var(--serif); letter-spacing: -.025em; }
+@media screen and (min-width: 48rem) {
+  .service-year h3 { position: sticky; top: calc(var(--site-header-height) + 24px); align-self: start; }
+}
+.service-year li + li { margin-top: .75rem; }
+.committee-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.committee-groups h3 { margin-bottom: .75rem; }
+.committee-groups li { padding-block: .5rem; border-top: 1px solid var(--border); }
+
+@media (max-width: 47.99rem) {
+  .grant-list li {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "date amount" "details details";
+  }
+  .contribution, .service-year, .committee-groups { grid-template-columns: minmax(0, 1fr); }
+  .contribution-project span { display: inline; margin-left: .5rem; }
+  .service-year h3 { font-size: 1.75rem; }
+}
+@media print {
+  .contribution, .record-section li { break-inside: avoid; }
+}

@@ -1,1 +1,77 @@
-<!DOCTYPE html><html>  <head>    <meta http-equiv="content-type" content="text/html; charset=windows-1252">    <link rel="stylesheet" href="http://code.jquery.com/mobile/1.3.2/jquery.mobile-1.3.2.min.css">    <script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>    <script src="http://code.jquery.com/mobile/1.3.2/jquery.mobile-1.3.2.min.js"></script>  </head>  <body>    <div data-role="page" id="pageone"> <font align="center" color="#000000">        <h1>Figure example</h1>      </font> <font align="center" color="#FFFFFF"> </font>      <table style="width: 100%; height: 415px;" border="0">        <tbody>          <tr>            <td style="width: 40%; text-align: center;"><img src="figure_file/1.png"                alt=""                style="width: 338px; height: 156px;">            </td>            <td style="width: 10%; text-align: center;"><a href="./figure_file/1.zip">Source code</a><br>            </td>            <td style="width: 40%; text-align: center;"><img src="figure_file/4.png"                alt=""                style="width: 383px; height: 176px;">            </td>            <td style="width: 10%; text-align: center;"><a href="./figure_file/4.zip">Source code</a><br>            </td>          </tr>          <tr>            <td style="text-align: center;"><img src="figure_file/2.png" alt=""                style="width: 372px; height: 171px;">            </td>            <td style="text-align: center;"><a href="./figure_file/2.zip">Source code</a> </td>            <td style="text-align: center;"><img src="figure_file/5.png" alt=""                style="width: 369px; height: 170px;">            </td>            <td style="text-align: center;"><a href="./figure_file/5.zip">Source code</a> </td>          </tr>          <tr>            <td style="text-align: center;"><img src="figure_file/3.png" alt=""                style="width: 350px; height: 161px;">            </td>            <td style="text-align: center;"><a href="./figure_file/3.zip">Source code</a> </td>            <td style="text-align: center;"><img src="figure_file/6.png" alt=""                style="width: 396px; height: 182px;">            </td>            <td style="text-align: center;"><a href="./figure_file/6.zip">Source code</a> </td>          </tr>        </tbody>      </table>      <font align="center" color="#000000">        <p><br>        </p>      </font> </div>  </body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Six examples of research figures with source scripts, sample data, and PDF output.">
+  <title>Gnuplot examples | Kevin Suo</title>
+  <link rel="icon" href="../favicon.ico">
+  <script src="../theme.js?v=3"></script>
+
+  <link rel="stylesheet" href="../palette.css?v=3">
+  <link rel="stylesheet" href="../site.css?v=4">
+</head>
+<body id="TOP">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-bar">
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html">About</a>
+<a href="../publication.html">Publications</a>
+<a href="../teaching.html">Teaching</a>
+<a href="../code-lab.html">CODE Lab</a>
+<a href="../opensource.html">Grants & Impact</a>
+<a href="../professional.html">Service</a>
+<a href="../travel.html">Travel</a>
+<a href="../resources.html" aria-current="location">Resources</a></nav>
+      <div class="header-actions">
+        <span class="institution">Kennesaw State University</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main" class="container page-main resources-page">
+  <div class="page-heading">
+    <a class="project-back" href="../resources.html#figure">← Research Resources</a>
+    <h1>Gnuplot examples</h1>
+    <p>Each ZIP includes a Gnuplot script, sample data, and the finished figure as a PDF.</p>
+  </div>
+  <div class="example-grid" id="pageone">
+    <figure>
+      <img src="figure_file/1.png" width="650" height="300" alt="Three latency curves for Sockperf and Memcached, with the blue series rising sharply at the highest percentiles.">
+      <figcaption>Latency percentiles · <a href="./figure_file/1.zip" download>Line plot source (ZIP)</a></figcaption>
+    </figure>
+    <figure>
+      <img src="figure_file/2.png" width="649" height="299" alt="Stacked bars break down average Sockperf latency by network component. Grouped bars compare average and tail latency.">
+      <figcaption>Sockperf latency · <a href="./figure_file/2.zip" download>Bar chart source (ZIP)</a></figcaption>
+    </figure>
+    <figure>
+      <img src="figure_file/3.png" width="649" height="299" alt="Two stacked area charts compare small periodic spikes with large sawtooth spikes over 100 tests.">
+      <figcaption>Latency over repeated tests · <a href="./figure_file/3.zip" download>Area chart source (ZIP)</a></figcaption>
+    </figure>
+    <figure>
+      <img src="figure_file/4.png" width="649" height="299" alt="Two panels show orange and blue values stacked in groups of five bars at intervals of 1, 2, 4, 8, and 16.">
+      <figcaption>Grouped comparisons · <a href="./figure_file/4.zip" download>Stacked bar source (ZIP)</a></figcaption>
+    </figure>
+    <figure>
+      <img src="figure_file/5.png" width="393" height="260" loading="lazy" alt="A heatmap with isolated peaks and a horizontal band of high values near the center. The color scale ranges from 0 to 10.">
+      <figcaption>Spatial patterns · <a href="./figure_file/5.zip" download>Heatmap source (ZIP)</a></figcaption>
+    </figure>
+    <figure>
+      <img src="figure_file/6.png" width="649" height="299" loading="lazy" alt="Two red line plots use the same axes to show a few broad peaks alongside fine fluctuations and sudden drops.">
+      <figcaption>Series at different resolutions · <a href="./figure_file/6.zip" download>Paired plot source (ZIP)</a></figcaption>
+    </figure>
+  </div>
+</main>
+<footer class="site-footer container">
+  <span>Kevin Suo · Department of Computer Science · Kennesaw State University</span>
+  <a href="#TOP">Back to top ↑</a>
+</footer>
+</body>
+</html>

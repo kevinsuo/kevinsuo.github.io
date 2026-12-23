@@ -2,20 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Academic service, reviewing, and professional activities.">
   <title>Professional Service | Kevin Suo</title>
   <link rel="icon" href="./favicon.ico">
-  <script src="./theme.js"></script>
+  <script src="./theme.js?v=3"></script>
 
-  <link rel="stylesheet" href="./site.css">
+  <link rel="stylesheet" href="./palette.css?v=3">
+  <link rel="stylesheet" href="./site.css?v=4">
+  <link rel="stylesheet" href="./records.css">
 </head>
-<body>
+<body id="TOP">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="TOP">
+<header class="site-header">
   <div class="container">
     <div class="header-bar">
-    <nav class="site-nav" aria-label="Main navigation"><a href="./index.html">About</a>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="./index.html">About</a>
 <a href="./publication.html">Publications</a>
 <a href="./teaching.html">Teaching</a>
 <a href="./code-lab.html">CODE Lab</a>
@@ -25,7 +28,7 @@
 <a href="./resources.html">Resources</a></nav>
       <div class="header-actions">
         <span class="institution">Kennesaw State University</span>
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
           <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
           <span class="theme-label">Light</span>
@@ -36,208 +39,244 @@
 </header>
 <main id="main" class="container page-main">
 <div class="page-heading"><p class="eyebrow">Kevin Suo · Kennesaw State University</p><h1>Professional Service</h1><p>Academic service, reviewing, and professional activities.</p></div>
-<div class="legacy-content">
+  <nav class="resource-nav" aria-label="Service by year and thesis committees">
+    <a href="#service-2027">2025–2027</a>
+    <a href="#service-2024">2022–2024</a>
+    <a href="#service-2021">2015–2021</a>
+    <a href="#service-other">Other service</a>
+    <a href="#thesis">Thesis committees</a>
+  </nav>
+  <section class="record-section" id="service" aria-labelledby="service-title">
+    <a name="Professional Services"></a>
+    <div class="section-heading"><h2 id="service-title">Academic service</h2></div>
+    <div class="service-year" id="service-2027">
+      <h3>2027</h3>
+      <ul role="list">
+        <li><a href="./ksuo_homepage_files/acdsa27-reviewer.pdf" aria-label="Reviewer for ACDSA 2027 (PDF)">Reviewer</a> for International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications (ACDSA 2027)</li>
+        <li>Reviewer for ACM Web Conference (WWW) 2027</li>
+        <li><a href="./ksuo_homepage_files/icassp27-reviewer.pdf" aria-label="Reviewer for ICASSP 2027 (PDF)">Reviewer</a> for International Conference on Acoustics, Speech, and Signal Processing (ICASSP) 2027</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2026">
+      <h3>2026</h3>
+      <ul role="list">
+        <li><a href="./ksuo_homepage_files/acdsa26-reviewer.pdf" aria-label="Reviewer for ACDSA 2026 (PDF)">Reviewer</a> for the 3rd International Conference on Artificial Intelligence, Computer, Data Sciences and Applications, 2026</li>
+        <li>Reviewer for the IEEE’s Transactions on Computers (TC) 2026</li>
+        <li>Reviewer for AIM-AHEAD FHIR Collaborative Training Programs 2026</li>
+        <li>Reviewer for the 5th International Conference on Electrical, Computer and Energy Technologies (ICECET) 2026</li>
+        <li>Technical program committee (TPC) member and reviewer of the International Conference on Computer Communication and the Internet (ICCCI 2026)</li>
+        <li>Computer and Information Science and Engineering (CISE) Computer Systems Research (CSR) <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2549533">Award (CSR-2549533)</a> of National Science Foundation 2026, <a href="https://www.kennesaw.edu/news/stories/2026/ksu-researcher-developing-safer-computing-vehicles.php" aria-label="News about the NSF CSR award">News</a></li>
+        <li>Reviewer for Journal of Parallel and Distributed Computing (JPDC) 2026</li>
+        <li>Reviewer for Journal of IEEE Access 2026</li>
+        <li>Reviewer for Journal of IEEE Transactions on Artificial Intelligence 2026</li>
+        <li>Reviewer for AIM-AHEAD Public-Private Partnerships for Improving Population Health using AI/ML 2026</li>
+        <li>Reviewer for Journal of Internet of Things (IoT) 2026</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2025">
+      <h3>2025</h3>
+      <ul role="list">
+        <li>Technical program committee (TPC) member and reviewer of the International Conference on Computer Communication and the Internet (ICCCI 2025)</li>
+        <li>Reviewer for the IEEE’s Transactions on Computers (TC) 2025</li>
+        <li>Reviewer for International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME) 2025</li>
+        <li>Reviewer for the IEEE’s Transactions on Mobile Computing (TMC) 2025</li>
+        <li>Technical program committee (TPC) member and reviewer of the IEEE International Conference on Cloud Computing 2025</li>
+        <li>Reviewer for AIM-AHEAD Program for AI Readiness (PAIR) Cohort 2 of NIH 2025</li>
+        <li>Reviewer for journal of Cyber Security and Applications 2025</li>
+        <li>Technical program committee (TPC) member and reviewer of International Conference on Networks, Communication and Computing (ICNCC 2025)</li>
+        <li>Reviewer for Journal of Internet of Things (IoT) 2025</li>
+        <li>Reviewer for Journal of IEEE Access (Access) 2025</li>
+        <li>Reviewer for American Indian Higher Education Consortium (AIHEC) - Summer Data Science Training Institute - Cohort 1, 2025</li>
+        <li>Reviewer for Journal of ACM Transactions on Embedded Computing Systems (TECS 2025)</li>
+        <li>Reviewer for Journal of ACM Transactions on Architecture and Code Optimization (TACO 2025)</li>
+        <li>Reviewer for AIM-AHEAD CDP Year 4: FAIR-MED of NIH 2025</li>
+        <li>Reviewer for AIM-AHEAD Clinicians Leading Ingenuity IN Al Quality (CLINAQ) Fellowship Program - Cohort 2 of NIH 2025</li>
+        <li>Reviewer for the International Conference on Electrical and Computer Engineering Researches (ICECER) 2025</li>
+        <li>Reviewer for AIM-AHEAD Public-Private Partnerships for Improving Population Health using AI/ML 2025</li>
+        <li>Reviewer for Journal of IEEE Transactions on Network and Service Management (TNSM 2025)</li>
+        <li>Reviewer for AIM-AHEAD All of Us Training Program Cohort 3, 2025</li>
+        <li>Reviewer for AIM-AHEAD Bridge2AI AI-READI Training Program Cohort 2, 2025</li>
+        <li>Reviewer for AIM-AHEAD Bridge2AI for Clinical Care Training Program Cohort 2, 2025</li>
+        <li>Reviewer for AIM-AHEAD &amp; NCATS Training Program Cohort 3, 2025</li>
+        <li>Reviewer for IEEE Transactions on Industrial Informatics, 2025</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2024">
+      <h3>2024</h3>
+      <ul role="list">
+        <li>Technical Committee and Reviewer for the International Conference on Networking and Services (ICNS) 2024</li>
+        <li>Reviewer for the IEEE’s Transactions on Computers (TC) 2024</li>
+        <li>Technical program committee (TPC) member and reviewer of the International Conference on Computer Communication and the Internet (ICCCI 2024)</li>
+        <li>Guest Editor of the Electronics Journal (Electronics 2024)</li>
+        <li>Technical program committee (TPC) member and reviewer of IEEE Cloud Summit 2024</li>
+        <li>Technical program committee (TPC) member and reviewer of ACMSE 2024</li>
+        <li>Technical program committee (TPC) member and reviewer of IEEE International Conference on Cloud Computing 2024</li>
+        <li>Nomination for the KSU Outstanding Online Teaching Award 2024</li>
+        <li><a href="./ksuo_homepage_files/icecet-2024-reviewer.pdf" aria-label="Reviewer for ICECET 2024 (PDF)">Reviewer</a> for the IEEE International Conference on Electrical, Computer, and Energy Technologies (ICECET) 2024</li>
+        <li>Reviewer for the 14th International Conference on Electronics, Communications and Networks (CECNet) 2024</li>
+        <li>Reviewer for AIM-AHEAD Research Fellows Program in AI/ML of NIH 2024</li>
+        <li>Technical program committee (TPC) member and reviewer of 13th International Conference on Networks, Communication and Computing (ICNCC 2024)</li>
+        <li>Reviewer for AIM-AHEAD &amp; NCATS Training Program in AI/ML of NIH 2024</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2023">
+      <h3>2023</h3>
+      <ul role="list">
+        <li>Faculties of KSU 2022-2023 <a href="https://research.kennesaw.edu/our/first-year-scholars/2022-2023-projects/index.php" aria-label="First-Year Scholars Program 2022–2023">First-Year Scholars Program</a></li>
+        <li>Technical program committee (TPC) member of the Nineteenth International Conference on Networking and Services (ICNS 2023)</li>
+        <li>Technical program committee (TPC) member of the IEEE World AI IoT Congress (AIIoT 2023)</li>
+        <li>Program committee (PC) member of the IEEE International Conference on Cloud Computing (IEEE CLOUD 23)</li>
+        <li><a href="./ksuo_homepage_files/iccci-2023-reviewer.pdf">Technical program committee (TPC) member</a> of the 5th International Conference on Computer Communication and the Internet (ICCCI 2023)</li>
+        <li>Reviewer for Journal of Cybernetics and Systems 2023</li>
+        <li>Reviewer for Journal of Applied Computing and Intelligence 2023</li>
+        <li>Session Chair for 5th International Conference on Computer Communication and the Internet (ICCCI 2023)</li>
+        <li>Volunteers for CCSE Spring 2023 Hackathon for Social Good</li>
+        <li>Reviewer for College of Computing and Software Engineering (CCSE) Computing Showcase (C-Day) Spring 2023</li>
+        <li>Reviewer for the 3rd IEEE International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME) 2023</li>
+        <li>Reviewer for the 3rd IEEE International Conference on Electrical, Computer, and Energy Technologies (ICECET) 2023</li>
+        <li>Technical Committee and Reviewer for the 12th International Conference on Networks, Communication and Computing (ICNCC) 2023</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2022">
+      <h3>2022</h3>
+      <ul role="list">
+        <li>Technical program committee (TPC) member of IEEE Annual Computing and Communication Workshop and Conference (CCWC 2022)</li>
+        <li>Technical program committee (TPC) member of IEEE World AI IoT Congress (AIIoT 2022)</li>
+        <li>Faculties of KSU 2021-2022 <a href="https://research.kennesaw.edu/our/first-year-scholars/2021-2022-projects/index.php" aria-label="First-Year Scholars Program 2021–2022">First-Year Scholars Program</a></li>
+        <li>CS Department Search Committee 2021-2022</li>
+        <li>Reviewer for IEEE Internet of Things (IoT 2022)</li>
+        <li>Judge at the Undergraduate Research Peer Mentor Program (Sophomore Scholars) Spring 2022</li>
+        <li>2021-2022 KSU <a href="./ksuo_homepage_files/2022-outstanding-early-career-award.pdf">Outstanding Early Career Faculty Award</a></li>
+        <li><a href="./ksuo_homepage_files/AIIoT-22-review.png" aria-label="Reviewer for AIIoT 2022 (image)">Reviewer</a> of IEEE World AI IoT Congress (AIIoT 2022)</li>
+        <li>Student Focus Group of CCSE in KSU (Spring 2022)</li>
+        <li>Associate Dean of Research Search Committee of CCSE in KSU (Summer 2022)</li>
+        <li>Technical program committee (TPC) member of 13th Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON 2022)</li>
+        <li>Reviewer for IEEE Transactions on Parallel and Distributed Systems 2022 (TPDS)</li>
+        <li>Computing and Communication Foundations (CCF) Software and Hardware Foundations (SHF) <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2210744">Award (SHF-2210744)</a> of National Science Foundation 2022, <a href="https://www.kennesaw.edu/news/stories/2022/kennesaw-state-faculty-member-receives-nsf-grant-to-improve-computing-systems.php" aria-label="News about the NSF SHF award">News</a></li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2021">
+      <h3>2021</h3>
+      <ul role="list">
+        <li>Technical program committee (TPC) member, <a href="./ksuo_homepage_files/ccwc2021-reviewer.pdf" aria-label="Outstanding reviewer at CCWC 2021 (PDF)">Outstanding reviewer</a> for IEEE 11th Annual Computing and Communication Workshop and Conference (CCWC 2021)</li>
+        <li><a href="./ksuo_homepage_files/ccwc-2021.pdf">Session chair</a> for IEEE 11th Annual Computing and Communication Workshop and Conference (CCWC 2021)</li>
+        <li>Reviewer for IEEE International Journal of Distributed Sensor Networks (IJDSN 2021)</li>
+        <li>Technical program committee (TPC) member for IEEE International Performance Computing and Communications Conference (IPCCC 2021)</li>
+        <li>Reviewer for IEEE Cluster Conference 2021 (CLUSTER)</li>
+        <li>Faculties of KSU 2020-2021 <a href="https://research.kennesaw.edu/our/first-year-scholars/2020-2021-projects/index.php" aria-label="First-Year Scholars Program 2020–2021">First-Year Scholars Program</a></li>
+        <li>My undergraduate students Tyler Holmes, Justin Duchatellier received <a href="https://ccse.kennesaw.edu/computing-showcase/%20cday-winners-sp21.php">2nd Place</a> of undergraduate research on C-day 2021</li>
+        <li><a href="https://research.kennesaw.edu/researchdev/summer-research-fellows/2021-fellows.php">Summer Research Fellows</a> of Kennesaw State University 2021</li>
+        <li>Computer and Information Science and Engineering (CISE) Research Initiation Initiative (CRII) <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2103459">Award (CPS-2103459)</a> of National Science Foundation 2021, <a href="https://www.kennesaw.edu/news/stories/2021/computer-science-nsf-grant-internet-of-things.php" aria-label="News about the NSF CRII award">News</a></li>
+        <li>Judge at the Undergraduate Research Peer Mentor Program (Sophomore Scholars) Fall 2021</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2020">
+      <h3>2020</h3>
+      <ul role="list">
+        <li>Reviewer for IEEE International Journal of Distributed Sensor Networks (IJDSN 2020)</li>
+        <li>Reviewer for Journal of Parallel and Distributed Computing (JPDC 2020)</li>
+        <li>Reviewer for Journal of ACM Transactions on Embedded Computing Systems (TECS 2020)</li>
+        <li>Program committee of the 29th International Conference on Computer Communications and Networks (ICCCN 2020)</li>
+        <li>Reviewer for IEEE Industrial Electronics Magazine (IEM 2020)</li>
+        <li>Reviewer for IEEE International Conference on Computer Design (ICCD 2020)</li>
+        <li>Reviewer for IEEE Transactions on Industrial Informatics 2020</li>
+        <li>Reviewer for IEEE International Performance Computing and Communications Conference (IPCCC 2020)</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2019">
+      <h3>2019</h3>
+      <ul role="list">
+        <li>Reviewer for IEEE International Workshop on Big Data and Cloud Performance (DCPerf 2019)</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2018">
+      <h3>2018</h3>
+      <ul role="list">
+        <li>Reviewer for Journal of Parallel and Distributed Computing (JPDC 2018)</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2017">
+      <h3>2017</h3>
+      <ul role="list">
+        <li>Reviewer for IEEE International Performance Computing and Communications Conference (IPCCC 2017)</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2016">
+      <h3>2016</h3>
+      <ul role="list">
+        <li>Reviewer for IEEE International Conference for Parallel Processing (ICPP 2016)</li>
+        <li>Reviewer for IEEE International Conference on Cloud Computing (CLOUD 2016)</li>
+        <li>Reviewer for IEEE International Performance Computing and Communications Conference (IPCCC 2016)</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-2015">
+      <h3>2015</h3>
+      <ul role="list">
+        <li>Reviewer for IEEE International Conference for Parallel Processing (ICPP 2015)</li>
+      </ul>
+    </div>
+    <div class="service-year" id="service-other">
+      <h3>Other</h3>
+      <ul role="list">
+        <li>Reviewer for AIM-AHEAD Public-Private Partnerships for Improving Population Health using AI/ML</li>
+        <li>Guest Editor Special Issue "Recent Progress of Edge Computing and IoT Integration in 6G" for Journal Electronics</li>
+      </ul>
+    </div>
+  </section>
 
-
-
-
-
-
-
-
-
-
-
-  <!-- Professional Services -->
-
-  <h4>
-      <a name="Professional Services" id="Professional Services"></a>
-      <font color="#872546">Academic Services</font>
-  </h4>
-
-<font color="#000000">
-  <ul>
-  <li>Reviewer for IEEE International Conference for Parallel Processing (ICPP 2015)</li>
-  <li>Reviewer for IEEE International Conference for Parallel Processing (ICPP 2016)</li>
-  <li>Reviewer for IEEE International Conference on Cloud Computing (CLOUD 2016)</li>
-  <li>Reviewer for IEEE International Performance Computing and Communications Conference (IPCCC 2016)</li>
-  <li>Reviewer for IEEE International Performance Computing and Communications Conference (IPCCC 2017)</li>
-  <li>Reviewer for Journal of Parallel and Distributed Computing (JPDC 2018)</li>
-  <li>Reviewer for IEEE International Workshop on Big Data and Cloud Performance (DCPerf 2019)</li>
-  <li>Reviewer for IEEE International Journal of Distributed Sensor Networks (IJDSN 2020)</li>
-  <li>Reviewer for Journal of Parallel and Distributed Computing (JPDC 2020)</li>
-  <li>Reviewer for Journal of ACM Transactions on Embedded Computing Systems (TECS 2020)</li>
-  <li>Program committee of the 29th International Conference on
-Computer Communications and Networks (ICCCN 2020)</li>
-  <li>Reviewer for IEEE Industrial Electronics Magazine (IEM 2020)</li>
-  <li>Reviewer for IEEE International Conference on Computer Design (ICCD 2020)</li>
-  <li>Reviewer for IEEE Transactions on Industrial Informatics 2020</li>
-  <li>Reviewer for IEEE International Performance Computing and Communications Conference (IPCCC 2020)</li>
-  <li>Technical program committee (TPC) member, <a href="./ksuo_homepage_files/ccwc2021-reviewer.pdf" style="color:#00ABA4">Outstanding reviewer</a> for IEEE 11th Annual Computing and Communication Workshop and Conference (CCWC 2021)</li>
-  <li><a href="./ksuo_homepage_files/ccwc-2021.pdf" style="color:#00ABA4">Session chair</a> for IEEE 11th Annual Computing and Communication Workshop and Conference (CCWC 2021)</li>
-  <li>Reviewer for IEEE International Journal of Distributed Sensor Networks (IJDSN 2021)</li>
-  <li>Technical program committee (TPC) member for IEEE International Performance Computing and Communications Conference (IPCCC 2021)</li>
-  <li>Reviewer for IEEE Cluster Conference 2021 (CLUSTER)</li>
-  <li>Faculties of KSU 2020-2021 <a href="https://research.kennesaw.edu/our/first-year-scholars/2020-2021-projects/index.php" style="color:#00ABA4">First-Year Scholars Program</a></li>
-  <li>My undergraduate students Tyler Holmes, Justin Duchatellier received <a href="https://ccse.kennesaw.edu/computing-showcase/%20cday-winners-sp21.php" style="color:#00ABA4">2nd Place</a> of undergraduate research on C-day 2021</li>
-  <li><a href="https://research.kennesaw.edu/researchdev/summer-research-fellows/2021-fellows.php" style="color:#00ABA4">Summer Research Fellows</a> of Kennesaw State University 2021</li>
-  <li>Computer and Information Science and Engineering (CISE) Research Initiation Initiative  (CRII) <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2103459" style="color:#00ABA4">Award (CPS-2103459)</a> of National Science Foundation 2021, <a href="https://www.kennesaw.edu/news/stories/2021/computer-science-nsf-grant-internet-of-things.php" style="color:#00ABA4">News</a></li>
-  <li>Technical program committee (TPC) member of IEEE Annual Computing and Communication Workshop and Conference (CCWC 2022)</li>
-  <li>Technical program committee (TPC) member of IEEE World AI IoT Congress (AIIoT 2022)</li>
-  <li>Faculties of KSU 2021-2022 <a href="https://research.kennesaw.edu/our/first-year-scholars/2021-2022-projects/index.php" style="color:#00ABA4">First-Year Scholars Program</a></li>
-  <li>Judge at the Undergraduate Research Peer Mentor Program (Sophomore Scholars) Fall 2021</li>
-  <li>CS Department Search Committee 2021-2022</li>
-  <li>Reviewer for IEEE Internet of Things (IoT 2022)</li>
-  <li>Judge at the Undergraduate Research Peer Mentor Program (Sophomore Scholars) Spring 2022</li>
-  <li>2021-2022 KSU <a href="./ksuo_homepage_files/2022-outstanding-early-career-award.pdf" style="color:#00ABA4">Outstanding Early Career Faculty Award</a></li>
-  <li><a href="./ksuo_homepage_files/AIIoT-22-review.png" style="color:#00ABA4">Reviewer</a> of IEEE World AI IoT Congress (AIIoT 2022)</li>
-  <li>Student Focus Group of CCSE in KSU (Spring 2022)</li>
-  <li>Associate Dean of Research Search Committee of CCSE in KSU (Summer 2022)</li>
-  <li>Technical program committee (TPC) member of 13th Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON 2022)</li>
-  <li>Reviewer for IEEE Transactions on Parallel and Distributed Systems 2022 (TPDS)</li>
-  <li>Computing and Communication Foundations (CCF) Software and Hardware Foundations (SHF) <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2210744" style="color:#00ABA4">Award (SHF-2210744)</a> of National Science Foundation 2022, <a href="https://www.kennesaw.edu/news/stories/2022/kennesaw-state-faculty-member-receives-nsf-grant-to-improve-computing-systems.php" style="color:#00ABA4">News</a></li>
-  <li>Faculties of KSU 2022-2023 <a href="https://research.kennesaw.edu/our/first-year-scholars/2022-2023-projects/index.php" style="color:#00ABA4">First-Year Scholars Program</a></li>
-  <li>Technical program committee (TPC) member of the Nineteenth International Conference on Networking and Services (ICNS 2023)</li>
-  <li>Technical program committee (TPC) member of the IEEE World AI IoT Congress (AIIoT 2023)</li>
-  <li>Program committee (PC) member of the IEEE International Conference on Cloud Computing (IEEE CLOUD 23)</li>
-  <li><a href="./ksuo_homepage_files/iccci-2023-reviewer.pdf" style="color:#00ABA4">Technical program committee (TPC) member</a> of the The 5th International Conference on Computer Communication and the Internet (ICCCI 2023)</li>
-  <li>Reviewer for Journal of Cybernetics and Systems 2023</li>
-  <li>Reviewer for Journal of Applied Computing and Intelligence 2023</li>
-  <li>Session Chair for 5th International Conference on Computer Communication and the Internet (ICCCI 2023)</li>
-  <li>Volunteers for CCSE Spring 2023 Hackathon for Social Good</li>
-  <li>Reviewer for College of Computing and Software Engineering (CCSE) Computing Showcase (C-Day) Spring 2023</li>
-  <li>Reviewer for the 3rd IEEE International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME) 2023</li>
-  <li>Reviewer for the 3rd IEEE International Conference on Electrical, Computer, and Energy Technologies (ICECET) 2023</li>
-  <li>Technical Committee and Reviewer for the 12th International Conference on Networks, Communication and Computing (ICNCC) 2023</li>
-  <li>Technical Committee and Reviewer for the International Conference on Networking and Services (ICNS) 2024</li>
-  <li>Reviewer for the IEEE’s Transactions on Computers (TC) 2024</li>
-  <li>Technical program committee (TPC) member and reviewer of the The International Conference on Computer Communication and the Internet (ICCCI 2024)</li>
-  <li>Guest Editor of the Electronics Journal (Electronics 2024)</li>
-  <li>Technical program committee (TPC) member and reviewer of IEEE Cloud Summit 2024</li>
-  <li>Technical program committee (TPC) member and reviewer of ACMSE 2024</li>
-  <li>Technical program committee (TPC) member and reviewer of IEEE
-International Conference on Cloud Computing 2024</li>
-  <li>Nomination for the KSU Outstanding Online Teaching Award 2024</li>
-  <li><a href="./ksuo_homepage_files/icecet-2024-reviewer.pdf" style="color:#00ABA4">Reviewer</a> for the IEEE International Conference on Electrical, Computer, and Energy Technologies (ICECET) 2024</li>
-  <li>Reviewer for the 14th International Conference on Electronics, Communications and Networks (CECNet) 2024</li>
-  <li>Reviewer for AIM-AHEAD Research Fellows Program in AI/ML of NIH 2024</li>
-  <li>Reviewer for AIM-AHEAD Public-Private Partnerships for Improving Population Health using AI/ML</li>
-  <li>Guest Editor Special Issue "Recent Progress of Edge Computing and IoT Integration in 6G" for Journal Electronics</li>
-  <li>Technical program committee (TPC) member and reviewer of 13th International Conference on Networks, Communication and Computing (ICNCC 2024)</li>
-  <li>Technical program committee (TPC) member and reviewer of the The International Conference on Computer Communication and the Internet (ICCCI 2025)</li>
-  <li>Reviewer for AIM-AHEAD & NCATS Training Program in AI/ML of NIH 2024</li>
-  <li>Reviewer for the IEEE’s Transactions on Computers (TC) 2025</li>
-  <li>Reviewer for International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME) 2025</li>
-  <li>Reviewer for the IEEE’s Transactions on Mobile Computing (TMC) 2025</li>
-  <li>Technical program committee (TPC) member and reviewer of the IEEE International Conference on Cloud Computing 2025</li>
-  <li>Reviewer for AIM-AHEAD Program for AI Readiness (PAIR) Cohort 2 of NIH 2025</li>
-  <li>Reviewer for journal of Cyber Security and Applications 2025</li>
-  <li>Technical program committee (TPC) member and reviewer of International Conference on Networks, Communication and Computing (ICNCC 2025)</li>
-  <li>Reviewer for Journal of Internet of Things (IoT) 2025</li>
-  <li>Reviewer for Journal of IEEE Access (Access) 2025</li>
-  <li>Reviewer for American Indian Higher Education Consortium (AIHEC) - Summer Data Science Training Institute - Cohort 1, 2025</li>
-  <li>Reviewer for Journal of ACM Transactions on Embedded Computing Systems (TECS 2025)</li>
-  <li>Reviewer for Journal of ACM Transactions on Architecture and Code Optimization (TACO 2025)</li>
-  <li>Reviewer for AIM-AHEAD CDP Year 4: FAIR-MED of NIH 2025</li>
-  <li>Reviewer for AIM-AHEAD Clinicians Leading Ingenuity IN Al Quality (CLINAQ) Fellowship Program - Cohort 2 of NIH 2025</li>
-  <li>Reviewer for the International Conference on Electrical and Computer Engineering Researches (ICECER) 2025</li>
-  <li>Reviewer for AIM-AHEAD Public-Private Partnerships for Improving Population Health using AI/ML 2025</li>
-  <li>Reviewer for Journal of IEEE Transactions on Network and Service Management (TNSM 2025)</li>
-  <li>Reviewer for AIM-AHEAD All of Us Training Program Cohort 3, 2025</li>
-  <li>Reviewer for AIM-AHEAD Bridge2AI AI-READI Training Program Cohort 2, 2025</li>
-  <li>Reviewer for AIM-AHEAD Bridge2AI for Clinical Care Training Program Cohort 2, 2025</li>
-  <li>Reviewer for AIM-AHEAD & NCATS Training Program Cohort 3, 2025</li>
-  <li><a href="./ksuo_homepage_files/acdsa26-reviewer.pdf" style="color:#00ABA4">Reviewer</a> for the 3rd International Conference on Artificial Intelligence, Computer, Data Sciences and Applications, 2026</li>
-  <li>Reviewer for IEEE Transactions on Industrial Informatics, 2025</li>
-  <li>Reviewer for the IEEE’s Transactions on Computers (TC) 2026</li>
-  <li>Reviewer for AIM-AHEAD FHIR Collaborative Training Programs 2026</li>
-  <li>Reviewer for the 5th International Conference on Electrical, Computer and Energy Technologies (ICECET) 2026</li>
-  <li>Technical program committee (TPC) member and reviewer of the The International Conference on Computer Communication and the Internet (ICCCI 2026)</li>
-  <li>Computer and Information Science and Engineering (CISE) Computer Systems Research  (CSR) <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2549533" style="color:#00ABA4">Award (CSR-2549533)</a> of National Science Foundation 2026, <a href="https://www.kennesaw.edu/news/stories/2026/ksu-researcher-developing-safer-computing-vehicles.php" style="color:#00ABA4">News</a></li>
-  <li>Reviewer for Journal of Parallel and Distributed Computing (JPDC) 2026</li>
-  <li>Reviewer for Journal of IEEE Access 2026</li>
-  <li>Reviewer for Journal of IIEEE Transactions on Artificial Intelligence 2026</li>
-  <li>Reviewer for AIM-AHEAD Public-Private Partnerships for Improving Population Health using AI/ML 2026</li>
-  <li><a href="./ksuo_homepage_files/acdsa27-reviewer.pdf" style="color:#00ABA4">Reviewer</a> for International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications (ACDSA 2027)</li>
-  <li>Reviewer for Journal of Internet of Things (IoT) 2026</li>
-  <li>Reviewer for ACM Web Conference (WWW) 2027</li>
-  <li><a href="./ksuo_homepage_files/icassp27-reviewer.pdf" style="color:#00ABA4">Reviewer</a> for International Conference on Acoustics, Speech, and Signal Processing (ICASSP) 2027</li>
-
-
-  </ul>
-</font>
-
-
-
-
-  <h4>
-      <a name="Professional Services" id="Professional Services-additional"></a>
-      <font color="#872546">Thesis Committee</font>
-  </h4>
-
-<font color="#000000">
-  <ul>
-  <li>William Stone, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Victor Youdom Kemmoe, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Daniel Karasek, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Sumedha Inamdar, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Yongmin Ju, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Hakem Alazmi, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Jhilakshi Sharma, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Divya Pramasani Mohandoss, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Teriwein Strickland, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Madhuri Desai, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Luke Cranfill, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Hongkyu Lee, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Srividya Rampally, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Ernst Fanfan, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Seunghyeon Shin, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Tong Chen, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Jui Mhatre, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Thinh Le, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Manh Nguyen, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Sri Sesha Sailaja Lakshmi Tulasi Khandavilli, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Nishat Tasnim, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Long Vu, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Nobel Dhar, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Md Romyull Islam, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Md Majedul Islam, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Ethan Hunt, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Jui Mhatre, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Madeline Frank, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Priyabrota Sen, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Joseph Natter, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Dillon Horton, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-  <li>Liang Tao, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Dheeraj Sai Tukkugudam, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Kaveen Jayamanna, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Hasitha Mahabaduge, Graduate Student, Kennesaw State University, thesis committee member.</li>
-  <li>Arnab Joy, Ph.D. Student, Kennesaw State University, thesis committee member.</li>
-
-
-
-  </ul>
-</font>
-
-
-
-  <a href="http://kevinsuo.github.io/#TOP" style="color:#872546">[TOP]</a><br>
-  <hr>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div>
+  <section class="record-section" id="thesis" aria-labelledby="thesis-title">
+    <a name="Professional Services-additional"></a>
+    <div class="section-heading"><h2 id="thesis-title">Thesis committees</h2></div>
+    <p>Thesis committee member at Kennesaw State University</p>
+    <div class="committee-groups">
+      <div>
+        <h3>Ph.D. students</h3>
+        <ul role="list">
+          <li>Thinh Le</li>
+          <li>Manh Nguyen</li>
+          <li>Nishat Tasnim</li>
+          <li>Long Vu</li>
+          <li>Nobel Dhar</li>
+          <li>Md Romyull Islam</li>
+          <li>Md Majedul Islam</li>
+          <li>Ethan Hunt</li>
+          <li>Jui Mhatre</li>
+          <li>Madeline Frank</li>
+          <li>Priyabrota Sen</li>
+          <li>Joseph Natter</li>
+          <li>Dillon Horton</li>
+          <li>Arnab Joy</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Graduate students</h3>
+        <ul role="list">
+          <li>William Stone</li>
+          <li>Victor Youdom Kemmoe</li>
+          <li>Daniel Karasek</li>
+          <li>Sumedha Inamdar</li>
+          <li>Yongmin Ju</li>
+          <li>Hakem Alazmi</li>
+          <li>Jhilakshi Sharma</li>
+          <li>Divya Pramasani Mohandoss</li>
+          <li>Teriwein Strickland</li>
+          <li>Madhuri Desai</li>
+          <li>Luke Cranfill</li>
+          <li>Hongkyu Lee</li>
+          <li>Srividya Rampally</li>
+          <li>Ernst Fanfan</li>
+          <li>Seunghyeon Shin</li>
+          <li>Tong Chen</li>
+          <li>Jui Mhatre</li>
+          <li>Sri Sesha Sailaja Lakshmi Tulasi Khandavilli</li>
+          <li>Liang Tao</li>
+          <li>Dheeraj Sai Tukkugudam</li>
+          <li>Kaveen Jayamanna</li>
+          <li>Hasitha Mahabaduge</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer container">
   <span>Kevin Suo · Department of Computer Science · Kennesaw State University</span>

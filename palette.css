@@ -4,24 +4,28 @@
   --ksu-gold: #ffc629;
   --ksu-black: #000000;
   --bg: #ffffff;
-  --surface: #f5f5f3;
-  --text: #242424;
-  --muted: #626262;
-  --accent: #242424;
-  --accent-soft: #fff6d6;
-  --border: #e4e1d9;
+  --surface: #f5f5f7;
+  --text: #1d1d1f;
+  --muted: #5e5e63;
+  --accent: #1d1d1f;
+  --accent-soft: #fff7df;
+  --border: #dedee2;
+  --underline: #a67a00;
+  --highlight: #bb2929;
   --warm: #715000;
   --focus: #715000;
 }
 :root[data-theme='dark'], body.dark-mode {
   color-scheme: dark;
-  --bg: #141414;
-  --surface: #202020;
-  --text: #f5f5f3;
-  --muted: #b4b4ae;
+  --bg: #131314;
+  --surface: #212123;
+  --text: #f5f5f7;
+  --muted: #b9b9bf;
   --accent: #ffc629;
   --accent-soft: #2c2615;
-  --border: #3a372e;
+  --border: #3b3b3f;
+  --underline: var(--ksu-gold);
+  --highlight: #ff6666;
   --warm: #ffc629;
   --focus: #ffc629;
 }
